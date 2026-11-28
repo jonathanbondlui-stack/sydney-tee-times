@@ -131,6 +131,22 @@ a.chip:hover{border-color:var(--accent)}.chip b{font:700 18px/1.1 "Bricolage Gro
 a.picked{border-color:var(--accent)!important;box-shadow:0 0 0 1px var(--accent)}
 @media(max-width:560px){.row{grid-template-columns:1fr auto}.time{grid-column:1/-1;font-size:26px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* Courses that could still add times for the picked date, and when they usually do */
+.soon{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:0 0 16px}
+.soon summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:12px 16px;font-size:14px}
+.soon summary::-webkit-details-marker{display:none}
+.soon summary .ic{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 18%,transparent);color:var(--accent);flex:none}
+.soon summary b{font-weight:600}.soon summary .sm{color:var(--mute)}
+.soon summary .chev{margin-left:auto;color:var(--mute);transition:transform .15s;flex:none}.soon[open] summary .chev{transform:rotate(180deg)}
+.soon ul{list-style:none;margin:0;padding:0 16px 4px;border-top:1px solid var(--line)}
+.soon li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.soon li:last-child{border-bottom:0}
+.soon .nm{font-weight:600}.soon .km{color:var(--mute);font-weight:400}
+.soon .wh{text-align:right}.soon .wh small{display:block;color:var(--mute);font-size:12px}
+.soon .wh.late{color:var(--warn-ink)}.soon .wh.unk{color:var(--mute)}
+.soon .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:10px 16px 14px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+.soon .foot button{background:none;border:0;padding:0;font:inherit;color:var(--accent);text-decoration:underline;cursor:pointer;text-align:left}
+@media (max-width:520px){.soon summary .sm{display:none}.soon .km{display:block;font-size:12px}.soon li{padding:8px 0}}
 </style>
 </head>
 <body>
@@ -167,6 +183,7 @@ a.picked{border-color:var(--accent)!important;box-shadow:0 0 0 1px var(--accent)
   <span class="toast" id="copied" role="status" hidden></span>
   <div class="tools" id="favWrap" hidden><label class="favonly"><input type="checkbox" id="favOnly"> <span aria-hidden="true">★</span> Favourites only <span id="favN"></span></label></div>
   <p class="unrel" id="unrel" hidden></p>
+  <details class="soon" id="soon" hidden></details>
   <div id="map" hidden></div>
   <div id="list"></div>
   <button class="more" id="more" hidden>Show more</button>
@@ -437,6 +454,43 @@ const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+Stri
 const days=[...Array(14)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()+i);return d});
 const mins=t=>{const[a,b]=t.split(":");return +a*60+ +b};
 const km=(a,b,c,d)=>{const r=Math.PI/180,x=(d-b)*r*Math.cos((a+c)/2*r),y=(c-a)*r;return Math.sqrt(x*x+y*y)*6371};
+// When clubs usually put up their times, read from the release log the same way releases.html does.
+let RLOG=null,REV=null,soonOpen=null;
+const rTZ=c=>(REGIONS[regionOf(c)]||{}).tz||"Australia/Sydney",rFmt={};
+function rLocal(t,tz){const f=rFmt[tz]||(rFmt[tz]=new Intl.DateTimeFormat("en-AU",{timeZone:tz,year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23",weekday:"short"}));
+  const p=Object.fromEntries(f.formatToParts(t).map(x=>[x.type,x.value]));return{date:`${p.year}-${p.month}-${p.day}`,wd:p.weekday,min:+p.hour*60+ +p.minute}}
+const rDay=s=>Date.UTC(+s.slice(0,4),+s.slice(5,7)-1,+s.slice(8,10))/864e5,rIso=n=>new Date(n*864e5).toISOString().slice(0,10);
+const rClock=m=>{m=((Math.round(m)%1440)+1440)%1440;const h=Math.floor(m/60),mm=m%60;return `${h%12||12}:${String(mm).padStart(2,"0")}${h<12?"am":"pm"}`};
+const rNice=s=>new Date(s+"T12:00:00Z").toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short",timeZone:"UTC"});
+function relEvents(){if(REV||!RLOG)return REV||{};const by=Object.fromEntries(ALL.map(c=>[c.id,c]));REV={};
+  for(const e of RLOG.events||[]){const c=by[e.c];if(!c)continue;const tz=rTZ(c),at=new Date(e.at),since=new Date(e.since),A=rLocal(at,tz),S=rLocal(since,tz),win=(at-since)/6e4;
+    (REV[e.c]||(REV[e.c]=[])).push({ahead:rDay(e.d)-rDay(A.date),wd:A.wd,win,from:S.min,to:A.min,mid:S.date===A.date?(S.min+A.min)/2:A.min-win/2})}
+  return REV}
+// The day (and time window, when it's steady) a club should put up times for `play`; null if there's no pattern yet.
+function relPredict(evs,play){
+  const p=evs.filter(e=>e.win<=90),days={};evs.forEach(e=>days[e.ahead]=(days[e.ahead]||0)+1);
+  const [top,cnt]=Object.entries(days).sort((a,b)=>b[1]-a[1])[0]||[];
+  let rel=null,use=p,ahead=null;
+  if(evs.length>=2&&cnt/evs.length>=.5){rel=rDay(play)-(+top);ahead=+top;use=p.filter(e=>String(e.ahead)===top)}
+  else if(p.length>=3){
+    const w={};p.forEach(e=>w[e.wd]=(w[e.wd]||0)+1);const [d,n]=Object.entries(w).sort((a,b)=>b[1]-a[1])[0];
+    if(n/p.length>=.8){const lo=Math.min(...p.map(e=>e.ahead)),want=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(d);
+      rel=rDay(play)-lo;while(new Date(rel*864e5).getUTCDay()!==want)rel--;use=p.filter(e=>e.wd===d)}}
+  if(rel===null)return null;
+  const mids=use.map(e=>e.mid),tight=use.length&&Math.max(...mids)-Math.min(...mids)<=60;
+  return{day:rel,ahead,lo:tight?Math.min(...use.map(e=>e.from)):null,hi:tight?Math.max(...use.map(e=>e.to)):null}}
+function relWhen(c,play){
+  const L=RLOG.looked||{},out=(RLOG.out||{})[c.id],today=rLocal(new Date(),rTZ(c)).date,lk=L[c.id]||L[c.part_of];
+  let edge=RLOG.looks?rIso(rDay(today)+RLOG.looks-1):"";if(lk&&lk>edge)edge=lk;
+  if(out&&play<=out)return{t:"Out now",s:"check the club’s page"};
+  const stops=out&&edge&&out<rIso(rDay(edge)-1);  // past the furthest date we read, we only know it isn't out if we've seen where its times stop
+  if((edge&&play>edge||out)&&!stops)return{t:"Too far ahead to tell",k:"unk"};
+  const r=relPredict(relEvents()[c.id]||[],play);
+  if(!r)return{t:"Not enough seen yet",k:"unk"};
+  const d=rIso(r.day);
+  if(d<today)return{t:"Usually out by now",s:"check the club’s page",k:"late"};
+  return{t:d===today?"Today":rNice(d),s:r.lo!=null?(r.lo===r.hi?`about ${rClock(r.lo)}`:`about ${rClock(r.lo)}–${rClock(r.hi)}`):r.ahead!=null?`usually ${r.ahead} day${r.ahead==1?"":"s"} ahead`:""}}
+fetch("tee-times-releases.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.events){RLOG=j;REV=null;if(REG&&TIMES.length)render()}}).catch(()=>{});
 const fmt=m=>{const h=Math.floor(m/60),mm=m%60;return `${h%12||12}:${String(mm).padStart(2,"0")}<small>${h>=12?"pm":"am"}</small>`};
 const hl=h=>{const w=Math.floor(h);return`${w%12||12}:${h>w?"30":"00"} ${w>=12?"pm":"am"}`};
 function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
@@ -493,7 +547,8 @@ function setup(){
   $("nearMe").onclick=nearMe;
   if(!START)locate();
   $("list").addEventListener("click",e=>{const f=e.target.closest(".fav");if(f)toggleFav(f.dataset.fav)});
-  $("favOnly").onchange=()=>{shown=12;render()};$("share").onclick=share;
+  $("favOnly").onchange=()=>{shown=12;render()};
+  $("soon").addEventListener("click",e=>{if(e.target.closest("summary"))soonOpen=!$("soon").open;if(e.target.id=="soonAlert")$("alertBtn").click()});$("share").onclick=share;
   if(ALERTS_API){$("alertBtn").hidden=false;$("alertBtn").onclick=openAlert;$("alertOn").onclick=alertOn;
     $("alertReady").onchange=()=>$("alertOn").disabled=!$("alertReady").checked;
     $("alertCopy").onclick=async()=>{try{await navigator.clipboard.writeText(alertTopic());$("alertCopy").textContent="Copied"}catch(e){}};
@@ -515,11 +570,19 @@ function render(){
   if($("favOnly").checked)r=r.filter(x=>FAVS.has(x.course));
   const s=$("sort").value;r.sort((a,b)=>s=="p"?(a.each??999)-(b.each??999)||a.t-b.t:s=="d"?a.d-b.d||a.t-b.t:a.t-b.t||a.d-b.d);
   const last={};TIMES.forEach(t=>{if(!last[t.course]||t.date>last[t.course])last[t.course]=t.date});
-  const notYet=!dates.length?[]:COURSES.filter(c=>c.enabled&&(!last[c.id]||last[c.id]<dt)&&km(w.lat??w.la,w.lo,c.lat,c.lon)<=dm).map(c=>c.name.replace(/ (Public )?Golf( Club| Course)?$/,""));
+  // Clubs that match the filters but have no times for this date yet (price and time of day aren't known until they do)
+  const notYet=!dates.length?[]:COURSES.filter(c=>c.enabled&&(!last[c.id]||last[c.id]<dt)&&(!$("kind").checked||champ(c))&&(!$("favOnly").checked||FAVS.has(c.id)))
+    .map(c=>({c,n:c.name.replace(/ (Public )?Golf( Club| Course)?$/,""),d:km(w.lat??w.la,w.lo,c.lat,c.lon)})).filter(x=>x.d<=dm).sort((a,b)=>a.d-b.d);
   const far=dates.some(d=>d>iso(addDays(7))),msg=[];
   if(far&&farState=="failed")msg.push("Later dates aren’t available right now. Please try again soon.");
   if(far&&farState=="ok"&&farAt)msg.push("Times this far ahead update every 6 hours, last at "+new Date(farAt).toLocaleString("en-AU",{dateStyle:"medium",timeStyle:"short"})+".");
-  if(notYet.length&&!(far&&farState=="failed"))msg.push(`${notYet.length} nearby ${notYet.length==1?"club doesn’t":"clubs don’t"} show times for ${several?"these dates":"this date"} yet: ${notYet.join(", ")}.`);
+  const sp=$("soon"),panel=!several&&RLOG&&notYet.length&&!(far&&farState=="failed");sp.hidden=!panel;
+  if(panel){const rows=notYet.map(x=>({...x,w:relWhen(x.c,dt)})),nm=new Date(dt+"T12:00").toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"});
+    sp.open=soonOpen??rows.length<=6;
+    sp.innerHTML=`<summary><span class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><b>${rows.length}${r.length?" more":""} ${rows.length==1?"course":"courses"} could add times for ${nm}</b> <span class="sm">· when they usually come out</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <ul>${rows.map(x=>`<li><span class="nm">${x.n}<span class="km"> · ${x.d<10?x.d.toFixed(1):Math.round(x.d)} km</span></span><span class="wh ${x.w.k||""}">${x.w.t}${x.w.s?`<small>${x.w.s}</small>`:""}</span></li>`).join("")}</ul>
+      <div class="foot"><span>Based on when each course has put up times${RLOG.since?" since "+new Date(RLOG.since).toLocaleDateString("en-AU",{day:"numeric",month:"short"}):""}. A guide, not a promise.</span>${ALERTS_API?`<button type="button" id="soonAlert">Get an alert when new times match your filters</button>`:""}</div>`}
+  else if(notYet.length&&!(far&&farState=="failed"))msg.push(`${notYet.length} nearby ${notYet.length==1?"club doesn’t":"clubs don’t"} show times for ${several?"these dates":"this date"} yet: ${notYet.map(x=>x.n).join(", ")}.`);
   $("unrel").textContent=msg.join(" ");$("unrel").hidden=!msg.length;
   const nc=new Set(r.map(x=>x.course)).size;$("count").textContent=r.length?`${distinct(r)} tee times at ${nc} ${nc==1?"course":"courses"}`:"";
   const pf=p=>p==null?"":"$"+(Number.isInteger(p)?p:p.toFixed(2));
