@@ -135,7 +135,7 @@ a.picked{border-color:var(--accent)!important;box-shadow:0 0 0 1px var(--accent)
 .soon summary::-webkit-details-marker{display:none}
 .soon summary .ic{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 18%,transparent);color:var(--accent);flex:none}
 .soon summary b{font-weight:600}.soon summary .sm{color:var(--mute)}
-.soon summary .chev{margin-left:auto;color:var(--mute);transition:transform .15s;flex:none}.soon[open] summary .chev{transform:rotate(180deg)}
+.soon summary .chev{margin-left:auto;color:var(--ink);transition:transform .15s;flex:none}.soon[open] summary .chev{transform:rotate(180deg)}
 .soon ul{list-style:none;margin:0;padding:0 16px 4px;border-top:1px solid var(--line)}
 .soon li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 14px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
 .soon li:last-child{border-bottom:0}
@@ -569,7 +569,7 @@ function render(){
   const sp=$("soon"),panel=!several&&RLOG&&notYet.length&&!(far&&farState=="failed");sp.hidden=!panel;
   if(panel){const rows=notYet.map(x=>({...x,w:relWhen(x.c,dt)})),nm=new Date(dt+"T12:00").toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"});
     sp.open=soonOpen??false;
-    sp.innerHTML=`<summary><span class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><b>${rows.length}${r.length?" more":""} ${rows.length==1?"course":"courses"} could add times for ${nm}</b> <span class="sm">· when they usually come out</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+    sp.innerHTML=`<summary><span class="ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><b>${rows.length}${r.length?" more":""} ${rows.length==1?"course":"courses"} could add times for ${nm}</b> <span class="sm">· when they usually come out</span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
       <ul>${rows.map(x=>`<li><span class="nm">${x.n}<span class="km"> · ${x.d<10?x.d.toFixed(1):Math.round(x.d)} km</span></span><span class="wh ${x.w.k||""}">${x.w.t}${x.w.s?`<small>${x.w.s}</small>`:""}</span></li>`).join("")}</ul>
       <div class="foot"><span>Based on when each course has put up times${RLOG.since?" since "+new Date(RLOG.since).toLocaleDateString("en-AU",{day:"numeric",month:"short"}):""}. A guide, not a promise.</span>${ALERTS_API?`<button type="button" id="soonAlert">Get an alert when new times match your filters</button>`:""}</div>`}
   else if(notYet.length&&!(far&&farState=="failed"))msg.push(`${notYet.length} nearby ${notYet.length==1?"club doesn’t":"clubs don’t"} show times for ${several?"these dates":"this date"} yet: ${notYet.map(x=>x.n).join(", ")}.`);
