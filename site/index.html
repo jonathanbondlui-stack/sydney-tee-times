@@ -33,6 +33,8 @@ h1{font:700 clamp(34px,7vw,56px)/1.02 "Bricolage Grotesque",system-ui,sans-serif
 .day[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}.day[aria-pressed=true] span{color:inherit}
 .dayopts{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;margin:-4px 0 16px}
 .dayopts .pick{display:flex!important;flex-direction:row!important;align-items:center;gap:10px;margin:0;font-size:14px;color:var(--mute)}
+.extras{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;width:100%}.extras[hidden]{display:none}
+.xd{display:inline-flex;align-items:center;gap:6px;background:var(--accent);border:1px solid var(--accent);color:var(--accent-ink);border-radius:999px;padding:5px 10px 5px 12px;font:inherit;font-size:14px;cursor:pointer}.xd span{font-size:17px;line-height:1}
 .multi{display:flex!important;flex-direction:row!important;align-items:center;gap:8px;margin:0;font-size:14px;cursor:pointer}.multi input{flex:none;width:18px;height:18px;margin:0;accent-color:var(--accent)}
 .chip .dl{display:block;font-size:11px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.03em}
 .filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 14px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:20px}
@@ -156,7 +158,8 @@ a.picked{border-color:var(--accent)!important;box-shadow:0 0 0 1px var(--accent)
   <div class="days" id="days" role="group" aria-label="Choose a day"></div>
   <div class="dayopts">
   <label class="multi"><input type="checkbox" id="multi"> Search several days at once</label>
-  <label class="pick">Or a later date, up to 4 weeks ahead <input type="date" id="pick"></label>
+  <label class="pick"><span id="pickLbl">Or a later date, up to 4 weeks ahead</span> <input type="date" id="pick"></label>
+  <div class="extras" id="extras" hidden></div>
   </div>
   <section class="filters" aria-label="Filters">
     <label>Players<select id="players"><option>1</option><option>2</option><option>3</option><option selected>4</option></select></label>
@@ -255,11 +258,22 @@ const forget=n=>{try{localStorage.setItem(RECENTK,JSON.stringify(recent().filter
 const regionOf=c=>c.region||"nsw";
 const $=id=>document.getElementById(id);
 let ALL=EMBED_COURSES,COURSES=ALL,REG=null,TIMES=[],demo=false,day=0,shown=12,rows=[],ME=null,START=null,view="list",M=null,LY=null,fitKey="";
-let picked=null,farAt=null,farState="none",KEPT={},multi=false,sel=new Set([0]);
+let picked=null,farAt=null,farState="none",KEPT={},multi=false,sel=new Set([0]),extra=new Set();
+// The dates being searched: a picked later date, or the chosen tiles plus any later dates added to a several-day search.
+const selDates=()=>picked?[iso(picked)]:[...[...sel].map(i=>iso(days[i])),...extra].sort();
+const markDays=()=>document.querySelectorAll(".day").forEach(x=>x.setAttribute("aria-pressed",!picked&&sel.has(+x.dataset.i)));
+const xNice=d=>new Date(d+"T12:00").toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"}).replace(",","");
+function drawExtras(){const e=$("extras");e.hidden=!extra.size;
+  e.innerHTML=[...extra].sort().map(d=>`<button type="button" class="xd" data-x="${d}" aria-label="Remove ${xNice(d)}">${xNice(d)} <span aria-hidden="true">×</span></button>`).join("");
+  $("pickLbl").textContent=(multi?"Add":"Or")+" a later date, up to 4 weeks ahead"}
 const cur=()=>picked||days[day],addDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return d};
 async function loadFar(){if(farState!="none")return;farState="loading";
   try{const r=await fetch(`tee-times-far-${REG}.json`,{cache:"no-store"});if(!r.ok)throw 0;const j=await r.json(),near=iso(addDays(7));TIMES=TIMES.concat(unpackFeed(j).filter(t=>t.date>near));KEPT={...(j.kept||{}),...KEPT};farAt=j.generated_at;farState="ok"}catch(e){farState="failed"}}
-async function pickDate(){const v=$("pick").value;shown=12;if(multi&&v){multi=false;$("multi").checked=false;sel=new Set([day])}
+async function pickDate(){const v=$("pick").value;shown=12;
+  if(multi){$("pick").value="";if(!v||v<$("pick").min||v>$("pick").max)return;
+    const i=days.findIndex(d=>iso(d)===v);if(i>=0){sel.add(i);day=Math.min(...sel)}else extra.add(v);markDays();drawExtras();
+    if(v>iso(addDays(7))&&farState=="none"){$("unrel").hidden=false;$("unrel").textContent="Loading later dates…";await loadFar()}
+    render();return}
   if(!v||v<$("pick").min||v>$("pick").max){picked=null;$("pick").value="";$("days").querySelector(`[data-i="${day}"]`).click();return}
   const i=days.findIndex(d=>iso(d)===v);if(i>=0){picked=null;$("days").querySelector(`[data-i="${i}"]`).click();return}
   const[y,m,d]=v.split("-").map(Number);picked=new Date(y,m-1,d);document.querySelectorAll(".day").forEach(x=>x.setAttribute("aria-pressed",false));
@@ -349,7 +363,7 @@ function placeBox(){const w=$("where"),ul=$("placeList");let items=[],active=-1;
   ul.onclick=e=>{e.preventDefault();const li=e.target.closest("li");if(!li)return;if(e.target.closest(".rm"))drop(+li.dataset.i);else pick(items[+li.dataset.i])}}
 // A link to a search (used by alerts, and still opened if someone has one) carries the days, the area and the filters. "Near me" is shared as the nearest suburb, never as exact coordinates.
 const SHARE_IDS=["players","holes","kind","from","to","dist","price","sort"];
-const shareLink=()=>{const q=new URLSearchParams(),dts=picked?[iso(picked)]:[...sel].sort((a,b)=>a-b).map(i=>iso(days[i]));
+const shareLink=()=>{const q=new URLSearchParams(),dts=selDates();
   if(dts.length)q.set("d",dts.join(","));
   let p=START;if(!p&&ME&&SUBURBS.length)p=SUBURBS.reduce((b,x)=>km(ME.la,ME.lo,x.la,x.lo)<km(ME.la,ME.lo,b.la,b.lo)?x:b);
   if(p)q.set("at",[p.n,(+p.la).toFixed(3),(+p.lo).toFixed(3)].join("|"));
@@ -507,7 +521,7 @@ async function loadRegion(reg){if(reg==REG)return;REG=reg;COURSES=ALL.filter(c=>
 // After the place changes: switch region if the nearest course is in another one, then redraw.
 async function moved(){const w=START||ME||HOME,reg=regionAt(w);$("city").textContent=cityAt(w,reg);
   if(reg!=REG){$("count").textContent="Loading tee times…";await loadRegion(reg);
-    if((picked&&iso(picked)>iso(addDays(7)))||[...sel].some(i=>i>7))await loadFar()}
+    if((picked&&iso(picked)>iso(addDays(7)))||[...sel].some(i=>i>7)||extra.size)await loadFar()}
   render()}
 async function load(){
   try{const r=await fetch("courses.json",{cache:"no-store"});if(r.ok)ALL=await r.json()}catch(e){}
@@ -516,11 +530,10 @@ function setup(){
   sel=new Set([day]);
   $("days").innerHTML=days.map((d,i)=>`<button class="day" aria-pressed="${i==day}" data-i="${i}"><span>${i==0?"Today":d.toLocaleDateString("en-AU",{weekday:"short"})}</span><b>${d.getDate()}</b><span>${d.toLocaleDateString("en-AU",{month:"short"})}</span></button>`).join("");
   // One day at a time, or with "Search several days" ticked, each tile toggles on and off.
-  const markDays=()=>document.querySelectorAll(".day").forEach(x=>x.setAttribute("aria-pressed",!picked&&sel.has(+x.dataset.i)));
-  const show=async()=>{markDays();shown=12;if([...sel].some(i=>i>7)&&farState=="none"){$("unrel").hidden=false;$("unrel").textContent="Loading later dates…";await loadFar()}render()};
+  const show=async()=>{markDays();drawExtras();shown=12;if(([...sel].some(i=>i>7)||extra.size)&&farState=="none"){$("unrel").hidden=false;$("unrel").textContent="Loading later dates…";await loadFar()}render()};
   $("days").onclick=e=>{const b=e.target.closest(".day");if(!b)return;const i=+b.dataset.i;picked=null;$("pick").value="";
     if(multi){if(sel.has(i))sel.delete(i);else sel.add(i)}else sel=new Set([i]);if(sel.size)day=Math.min(...sel);show()};
-  $("multi").onchange=()=>{multi=$("multi").checked;if(!multi){if(!sel.size)day=0;sel=new Set([day])}else if(picked){picked=null;$("pick").value="";sel=new Set([day])}show()};
+  $("multi").onchange=()=>{multi=$("multi").checked;if(!multi){extra.clear();if(!sel.size)day=0;sel=new Set([day])}else if(picked){picked=null;$("pick").value="";sel=new Set([day])}show()};
   const hrs=[...Array(28)].map((_,i)=>5+i/2); // every 30 minutes
   $("from").innerHTML=hrs.map(h=>`<option value="${h}">${hl(h)}</option>`).join("");
   $("to").innerHTML=hrs.map(h=>`<option value="${h+.5}" ${h==18.5?"selected":""}>${hl(h+.5)}</option>`).join("");
@@ -532,8 +545,10 @@ function setup(){
     const at=(sq.get("at")||"").split("|");if(at.length==3&&at[0]&&isFinite(+at[1])&&isFinite(+at[2])){START={n:at[0],la:+at[1],lo:+at[2]};markNear()}
     const want=(sq.get("d")||"").split(",").filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d)&&d>=iso(days[0]));
     const idx=want.map(d=>days.findIndex(x=>iso(x)==d)).filter(i=>i>=0);
-    if(idx.length){sel=new Set(idx);day=Math.min(...idx);if(idx.length>1){multi=true;$("multi").checked=true}}
-    else if(want.length&&want[0]<=iso(addDays(28)))sharedPick=want[0];
+    const later=want.filter(d=>days.findIndex(x=>iso(x)==d)<0&&d<=iso(addDays(28)));
+    if(idx.length+later.length>1){multi=true;$("multi").checked=true;sel=new Set(idx);later.forEach(d=>extra.add(d));day=idx.length?Math.min(...idx):0}
+    else if(idx.length){sel=new Set(idx);day=idx[0]}
+    else if(later.length)sharedPick=later[0];
     if(sq.get("view")=="map")view="map";
     markDays();history.replaceState(null,"",location.pathname)}
   ["players","holes","kind","from","to","dist","price","sort","dirq"].forEach(id=>$(id).oninput=()=>{shown=12;save();render()});
@@ -546,16 +561,17 @@ function setup(){
     $("alertCopy").onclick=async()=>{try{await navigator.clipboard.writeText(alertTopic());$("alertCopy").textContent="Copied"}catch(e){}};
     $("alertList").onclick=e=>{const b=e.target.closest("[data-stop]");if(b)alertStop(b.dataset.stop)}}
   $("pick").min=iso(days[0]);$("pick").max=iso(addDays(28));$("pick").onchange=pickDate;
+  $("extras").onclick=e=>{const b=e.target.closest("[data-x]");if(!b)return;extra.delete(b.dataset.x);drawExtras();shown=12;render()};drawExtras();
   $("vList").onclick=()=>setView("list");$("vMap").onclick=()=>setView("map");
   $("more").onclick=()=>{shown+=12;render()};let cols=colsNow();
   addEventListener("resize",()=>{const n=colsNow();if(n!=cols&&view=="list"){cols=n;render()}});
   loadRegion(regionAt(START||ME||HOME)).then(()=>{$("city").textContent=cityAt(START||ME||HOME,REG);
     const first=days.findIndex(d=>TIMES.some(t=>t.date===iso(d)));if(first>0&&!sq.has("d")){day=first;sel=new Set([day]);markDays()}
     if(view=="map"){view="list";setView("map")}
-    if(sharedPick){$("pick").value=sharedPick;pickDate()}else if([...sel].some(i=>i>7))show();else render()})}
+    if(sharedPick){$("pick").value=sharedPick;pickDate()}else if([...sel].some(i=>i>7)||extra.size)show();else render()})}
 function render(){
   closePick();PICKS.length=0;
-  const by=Object.fromEntries(COURSES.map(c=>[c.id,c])),w=START||ME||HOME,pl=+$("players").value,hf=$("holes").value,f=+$("from").value*60,to=+$("to").value*60,mx=+$("price").value,dm=+$("dist").value,dates=picked?[iso(picked)]:[...sel].sort((a,b)=>a-b).map(i=>iso(days[i])),dt=dates[0],late={},several=dates.length>1,RG=REGIONS[REG]||REGIONS.nsw;dates.forEach(d=>late[d]=sunset(d,w.lat??w.la,w.lo,RG.tz)-ROUND_MINS);
+  const by=Object.fromEntries(COURSES.map(c=>[c.id,c])),w=START||ME||HOME,pl=+$("players").value,hf=$("holes").value,f=+$("from").value*60,to=+$("to").value*60,mx=+$("price").value,dm=+$("dist").value,dates=selDates(),dt=dates[0],late={},several=dates.length>1,RG=REGIONS[REG]||REGIONS.nsw;dates.forEach(d=>late[d]=sunset(d,w.lat??w.la,w.lo,RG.tz)-ROUND_MINS);
   let r=TIMES.filter(x=>late[x.date]!=null&&by[x.course]).map(x=>{const party=partyOf(x);const shown=x.price==null?null:x.price/party,m=mins(x.time);return{...x,c:by[x.course],m,t:dates.indexOf(x.date)*1440+m,party,shown,each:x.only?null:shown}}).map(x=>({...x,d:km(w.lat??w.la,w.lo,x.c.lat,x.c.lon)}))
    .filter(x=>(x.party==1?x.spots>=pl:x.party==pl)&&x.m>=f&&x.m<to&&(mx>=200||x.each==null||x.each<=mx)&&x.d<=dm&&(!$("kind").checked||champ(x.c))&&(hf=="0"||(hf=="9"?holesOf(x)&&holesOf(x)<18:fullRound(x,late[x.date],18))));
   const s=$("sort").value;r.sort((a,b)=>s=="p"?(a.each??999)-(b.each??999)||a.t-b.t:s=="d"?a.d-b.d||a.t-b.t:a.t-b.t||a.d-b.d);
