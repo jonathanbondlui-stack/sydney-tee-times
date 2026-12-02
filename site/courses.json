@@ -2683,14 +2683,15 @@
   "lat": -36.6685,
   "lon": 149.8708,
   "suburb": "Bega",
-  "status": "online",
-  "platform": "golfnow",
-  "host": "www.golfnow.com.au",
-  "facility_id": 15915,
-  "book_url": "https://www.golfnow.com.au/tee-times/facility/15915-bega-country-club/search#date={gn_date}",
-  "enabled": true,
-  "checked": "2026-11-08",
-  "par": 72
+  "status": "phone",
+  "platform": "none",
+  "enabled": false,
+  "checked": "2026-11-30",
+  "par": 72,
+  "phone": "(02) 6492 1570",
+  "address": "Tarraganda Lane, Bega",
+  "note": "No longer books online through GolfNow (since late November 2026). Call the club to book.",
+  "source": "directory"
  },
  {
   "id": "pambula-merimbula",
