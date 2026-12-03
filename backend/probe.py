@@ -18,7 +18,7 @@ found = 0
 for cand in cands:
     hosts = cand.pop("probe_hosts", [])
     existing = have.get(cand["id"])
-    if existing and existing.get("enabled"):
+    if existing and (existing.get("enabled") or existing.get("paused")):
         continue
     hit = None
     for h in hosts:

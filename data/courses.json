@@ -9,11 +9,13 @@
   "platform": "miclub",
   "host": "moorepark.miclub.com.au",
   "resource_id": 3050007,
-  "enabled": true,
+  "enabled": false,
   "phone": "(02) 9663 1064",
   "note": "Course is being reduced to 12 holes.",
   "par": 45,
-  "holes": 12
+  "holes": 12,
+  "paused": true,
+  "book_url": "https://moorepark.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3050007&selectedDate={iso_date}"
  },
  {
   "id": "cammeray",
@@ -25,9 +27,11 @@
   "platform": "miclub",
   "host": "cammeray.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "par": 27,
-  "holes": 9
+  "holes": 9,
+  "paused": true,
+  "book_url": "https://cammeray.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "northbridge",
@@ -39,8 +43,10 @@
   "platform": "miclub",
   "host": "northbridge.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 64
+  "enabled": false,
+  "par": 64,
+  "paused": true,
+  "book_url": "https://northbridge.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "eastlake",
@@ -52,8 +58,10 @@
   "platform": "miclub",
   "host": "www.eastlakegolfclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 72
+  "enabled": false,
+  "par": 72,
+  "paused": true,
+  "book_url": "https://www.eastlakegolfclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "chatswood",
@@ -65,9 +73,11 @@
   "platform": "miclub",
   "host": "chatswood.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "par": 44,
-  "holes": 12
+  "holes": 12,
+  "paused": true,
+  "book_url": "https://chatswood.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "massey-park",
@@ -79,8 +89,10 @@
   "platform": "miclub",
   "host": "masseypark.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 66
+  "enabled": false,
+  "par": 66,
+  "paused": true,
+  "book_url": "https://masseypark.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "balgowlah",
@@ -92,8 +104,10 @@
   "platform": "miclub",
   "host": "www.balgowlahgolfclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 33
+  "enabled": false,
+  "par": 33,
+  "paused": true,
+  "book_url": "https://www.balgowlahgolfclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "wakehurst",
@@ -105,8 +119,10 @@
   "platform": "miclub",
   "host": "www.wakehurstgolf.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 72
+  "enabled": false,
+  "par": 72,
+  "paused": true,
+  "book_url": "https://www.wakehurstgolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "north-ryde",
@@ -118,8 +134,10 @@
   "platform": "miclub",
   "host": "northryde.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 69
+  "enabled": false,
+  "par": 69,
+  "paused": true,
+  "book_url": "https://northryde.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "warringah",
@@ -131,8 +149,10 @@
   "platform": "miclub",
   "host": "warringah.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 70
+  "enabled": false,
+  "par": 70,
+  "paused": true,
+  "book_url": "https://warringah.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "gordon",
@@ -144,8 +164,10 @@
   "platform": "miclub",
   "host": "www.gordongolfcourse.com.au",
   "resource_id": 187,
-  "enabled": true,
-  "par": 65
+  "enabled": false,
+  "par": 65,
+  "paused": true,
+  "book_url": "https://www.gordongolfcourse.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=187&selectedDate={iso_date}"
  },
  {
   "id": "bexley",
@@ -157,8 +179,10 @@
   "platform": "miclub",
   "host": "www.bexleygolf.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 64
+  "enabled": false,
+  "par": 64,
+  "paused": true,
+  "book_url": "https://www.bexleygolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "the-coast",
@@ -170,8 +194,10 @@
   "platform": "miclub",
   "host": "www.coastgolf.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 70
+  "enabled": false,
+  "par": 70,
+  "paused": true,
+  "book_url": "https://www.coastgolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "carnarvon",
@@ -183,8 +209,10 @@
   "platform": "miclub",
   "host": "carnarvon.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 72
+  "enabled": false,
+  "par": 72,
+  "paused": true,
+  "book_url": "https://carnarvon.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "long-reef",
@@ -196,8 +224,10 @@
   "platform": "miclub",
   "host": "longreef.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 71
+  "enabled": false,
+  "par": 71,
+  "paused": true,
+  "book_url": "https://longreef.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "sefton",
@@ -209,8 +239,10 @@
   "platform": "miclub",
   "host": "sefton.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 54
+  "enabled": false,
+  "par": 54,
+  "paused": true,
+  "book_url": "https://sefton.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "north-turramurra",
@@ -222,8 +254,10 @@
   "platform": "miclub",
   "host": "northturramurra.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 68
+  "enabled": false,
+  "par": 68,
+  "paused": true,
+  "book_url": "https://northturramurra.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "kareela",
@@ -235,8 +269,10 @@
   "platform": "miclub",
   "host": "kareela.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 65
+  "enabled": false,
+  "par": 65,
+  "paused": true,
+  "book_url": "https://kareela.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "lane-cove",
@@ -335,12 +371,14 @@
   "lon": 150.86214,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "stonecutters.miclub.com.au",
   "resource_id": 3000000,
   "source": "club",
   "checked": "2026-11-03",
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://stonecutters.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "mona-vale",
@@ -350,10 +388,12 @@
   "lon": 151.30751,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "monavale.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://monavale.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "bardwell-valley",
@@ -384,10 +424,12 @@
   "lon": 151.13823,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "woolooware.miclub.com.au",
   "resource_id": 3000000,
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://woolooware.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "cabramatta",
@@ -397,10 +439,12 @@
   "lon": 150.91569,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "cabramatta.miclub.com.au",
   "resource_id": 3000000,
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://cabramatta.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "bankstown",
@@ -410,10 +454,12 @@
   "lon": 150.98325,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "bankstown.miclub.com.au",
   "resource_id": 3000000,
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://bankstown.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "palm-beach",
@@ -444,10 +490,12 @@
   "lon": 151.116,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "asquith.miclub.com.au",
   "resource_id": 3000000,
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://asquith.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "dunheved",
@@ -478,10 +526,12 @@
   "lon": 151.26302,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "woollahra.miclub.com.au",
   "resource_id": 3000000,
-  "par": 34
+  "par": 34,
+  "paused": true,
+  "book_url": "https://woollahra.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "oak-point",
@@ -491,12 +541,14 @@
   "lon": 150.97258,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "oakpoint.miclub.com.au",
   "resource_id": 3000000,
   "note": "Some directories still list this course as Liverpool Golf Club.",
   "checked": "2026-11-05",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://oakpoint.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "lakeside-camden",
@@ -524,10 +576,12 @@
   "lon": 150.87716,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "macquarielinks.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://macquarielinks.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "campbelltown",
@@ -537,10 +591,12 @@
   "lon": 150.78622,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "campbelltown.miclub.com.au",
   "resource_id": 3000000,
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://campbelltown.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "marrickville",
@@ -568,10 +624,12 @@
   "lon": 151.13149,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "beverleypark.miclub.com.au",
   "resource_id": 3000000,
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://beverleypark.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "cumberland",
@@ -581,10 +639,12 @@
   "lon": 150.94435,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "cumberland.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://cumberland.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "richmond",
@@ -594,7 +654,7 @@
   "lon": 150.76295,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "note": "Books online through the club's own site.",
   "phone": "(02) 4578 1739",
   "address": "34 Bourke St, Richmond",
@@ -605,7 +665,8 @@
   "resource_id": 3000000,
   "cta": "Book a tee time",
   "book_url": "https://www.richmondgolfclub.com.au/cms/public-bookings/",
-  "par": 70
+  "par": 70,
+  "paused": true
  },
  {
   "id": "canterbury",
@@ -634,10 +695,12 @@
   "lon": 150.62884,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "antillpark.miclub.com.au",
   "resource_id": 3000000,
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://antillpark.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "avalon",
@@ -683,10 +746,12 @@
   "lon": 150.8022,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "windsor.miclub.com.au",
   "resource_id": 3000000,
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://windsor.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "barnwell-park",
@@ -763,10 +828,12 @@
   "lon": 151.01742,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "muirfield.miclub.com.au",
   "resource_id": 3000000,
-  "par": 69
+  "par": 69,
+  "paused": true,
+  "book_url": "https://muirfield.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "leonay",
@@ -871,7 +938,7 @@
   "lon": 150.85596,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "note": "Bookings are essential and can be made online.",
   "phone": "(02) 4580 2800",
   "address": "4 Pitt Town Bottoms Rd, Pitt Town",
@@ -882,7 +949,8 @@
   "resource_id": 3000000,
   "cta": "Book a tee time",
   "book_url": "https://lynwoodcc.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?booking_resource_id=3000000",
-  "par": 72
+  "par": 72,
+  "paused": true
  },
  {
   "id": "brighton-lakes",
@@ -892,10 +960,12 @@
   "lon": 150.96274,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "brightonlakes.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://brightonlakes.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "grose-river",
@@ -1002,11 +1072,13 @@
   "lon": 151.2079,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "castlecove.miclub.com.au",
   "resource_id": 3000000,
   "par": 32,
-  "holes": 9
+  "holes": 9,
+  "paused": true,
+  "book_url": "https://castlecove.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "macarthur-grange",
@@ -1132,7 +1204,7 @@
   "lon": 151.06843,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "note": "Non-members can play every day except Saturday, after the morning competitions finish.",
   "host": "www.strathfieldgolf.com.au",
   "resource_id": 3000000,
@@ -1142,7 +1214,9 @@
   "holes": 18,
   "website": "https://www.strathfieldgolf.com.au/",
   "checked": "2026-11-03",
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://www.strathfieldgolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "bayview",
@@ -1152,14 +1226,16 @@
   "lon": 151.29591,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "host": "bayviewgolfclub.com.au",
   "resource_id": 3000000,
   "phone": "(02) 9999 3078",
   "address": "1825 Pittwater Rd, Mona Vale",
   "source": "club",
   "checked": "2026-11-16",
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://bayviewgolfclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "riverside-oaks",
@@ -1169,7 +1245,7 @@
   "lon": 150.92,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "coords_approx": true,
   "host": "riversideoaks.miclub.com.au",
   "resource_id": 3000000,
@@ -1177,7 +1253,9 @@
   "address": "74 O'Briens Rd, Cattai",
   "source": "directory",
   "checked": "2026-11-03",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://riversideoaks.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "ryde-parramatta",
@@ -1499,7 +1577,7 @@
   "lon": 150.7583,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "source": "club",
   "checked": "2026-11-04",
   "note": "You need to register free as a public member on the club's site before booking.",
@@ -1508,7 +1586,8 @@
   "resource_id": 3000000,
   "cta": "Book a tee time",
   "book_url": "https://www.twincreeksgolf.com.au/cms/public-bookings/",
-  "par": 72
+  "par": 72,
+  "paused": true
  },
  {
   "id": "kurrajong-hills",
@@ -1569,8 +1648,10 @@
   "platform": "miclub",
   "host": "gosford.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 71
+  "enabled": false,
+  "par": 71,
+  "paused": true,
+  "book_url": "https://gosford.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "magenta-shores",
@@ -1596,8 +1677,10 @@
   "platform": "miclub",
   "host": "shellybeach.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 71
+  "enabled": false,
+  "par": 71,
+  "paused": true,
+  "book_url": "https://shellybeach.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "wyong",
@@ -1609,8 +1692,10 @@
   "platform": "miclub",
   "host": "www.wyonggolfclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 71
+  "enabled": false,
+  "par": 71,
+  "paused": true,
+  "book_url": "https://www.wyonggolfclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "kooindah-waters",
@@ -1622,8 +1707,10 @@
   "platform": "miclub",
   "host": "kooindahwatersgolf.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 72
+  "enabled": false,
+  "par": 72,
+  "paused": true,
+  "book_url": "https://kooindahwatersgolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "toukley",
@@ -1649,8 +1736,10 @@
   "platform": "miclub",
   "host": "www.newcastlegolfclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 72
+  "enabled": false,
+  "par": 72,
+  "paused": true,
+  "book_url": "https://www.newcastlegolfclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "merewether",
@@ -1662,8 +1751,10 @@
   "platform": "miclub",
   "host": "merewethergolf.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 70
+  "enabled": false,
+  "par": 70,
+  "paused": true,
+  "book_url": "https://merewethergolf.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "waratah",
@@ -1675,8 +1766,10 @@
   "platform": "miclub",
   "host": "waratah.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 71
+  "enabled": false,
+  "par": 71,
+  "paused": true,
+  "book_url": "https://waratah.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "belmont",
@@ -1688,8 +1781,10 @@
   "platform": "miclub",
   "host": "belmontgolf.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 72
+  "enabled": false,
+  "par": 72,
+  "paused": true,
+  "book_url": "https://belmontgolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "toronto",
@@ -1701,8 +1796,10 @@
   "platform": "miclub",
   "host": "toronto.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 71
+  "enabled": false,
+  "par": 71,
+  "paused": true,
+  "book_url": "https://toronto.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "shortland-waters",
@@ -1714,8 +1811,10 @@
   "platform": "miclub",
   "host": "shortlandwaters.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 71
+  "enabled": false,
+  "par": 71,
+  "paused": true,
+  "book_url": "https://shortlandwaters.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "kurri-kurri",
@@ -1727,8 +1826,10 @@
   "platform": "miclub",
   "host": "kurri.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 72
+  "enabled": false,
+  "par": 72,
+  "paused": true,
+  "book_url": "https://kurri.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "maitland",
@@ -1740,8 +1841,10 @@
   "platform": "miclub",
   "host": "embc.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 69
+  "enabled": false,
+  "par": 69,
+  "paused": true,
+  "book_url": "https://embc.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "cypress-lakes",
@@ -1753,8 +1856,10 @@
   "platform": "miclub",
   "host": "www.cypresslakes.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 72
+  "enabled": false,
+  "par": 72,
+  "paused": true,
+  "book_url": "https://www.cypresslakes.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "the-vintage",
@@ -1766,8 +1871,10 @@
   "platform": "miclub",
   "host": "vintage.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 71
+  "enabled": false,
+  "par": 71,
+  "paused": true,
+  "book_url": "https://vintage.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "nelson-bay",
@@ -1779,8 +1886,10 @@
   "platform": "miclub",
   "host": "nelsonbay.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 72
+  "enabled": false,
+  "par": 72,
+  "paused": true,
+  "book_url": "https://nelsonbay.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "pacific-dunes",
@@ -1792,8 +1901,10 @@
   "platform": "miclub",
   "host": "pacificdunes.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 72
+  "enabled": false,
+  "par": 72,
+  "paused": true,
+  "book_url": "https://pacificdunes.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "horizons",
@@ -1805,8 +1916,10 @@
   "platform": "miclub",
   "host": "horizons.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 72
+  "enabled": false,
+  "par": 72,
+  "paused": true,
+  "book_url": "https://horizons.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "hawks-nest",
@@ -1818,8 +1931,10 @@
   "platform": "miclub",
   "host": "hawksnest.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 72
+  "enabled": false,
+  "par": 72,
+  "paused": true,
+  "book_url": "https://hawksnest.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "muree",
@@ -1845,8 +1960,10 @@
   "platform": "miclub",
   "host": "wollongong.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 70
+  "enabled": false,
+  "par": 70,
+  "paused": true,
+  "book_url": "https://wollongong.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "links-shell-cove",
@@ -1858,8 +1975,10 @@
   "platform": "miclub",
   "host": "linksshellcove.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 70
+  "enabled": false,
+  "par": 70,
+  "paused": true,
+  "book_url": "https://linksshellcove.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "kiama",
@@ -1871,8 +1990,10 @@
   "platform": "miclub",
   "host": "kiama.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 66
+  "enabled": false,
+  "par": 66,
+  "paused": true,
+  "book_url": "https://kiama.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "bowral",
@@ -1884,8 +2005,10 @@
   "platform": "miclub",
   "host": "bowral.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 69
+  "enabled": false,
+  "par": 69,
+  "paused": true,
+  "book_url": "https://bowral.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "moss-vale",
@@ -1897,8 +2020,10 @@
   "platform": "miclub",
   "host": "www.mossvalegolfclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
-  "par": 71
+  "enabled": false,
+  "par": 71,
+  "paused": true,
+  "book_url": "https://www.mossvalegolfclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "leura",
@@ -1954,11 +2079,13 @@
   "platform": "miclub",
   "host": "everglades.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "par": 67,
   "holes": 18,
   "checked": "2026-11-06",
-  "website": "https://evergladescc.com.au/"
+  "website": "https://evergladescc.com.au/",
+  "paused": true,
+  "book_url": "https://everglades.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "the-springs",
@@ -1970,11 +2097,13 @@
   "platform": "miclub",
   "host": "thesprings.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "par": 72,
   "holes": 18,
   "checked": "2026-11-06",
-  "website": "https://thesprings.com.au/"
+  "website": "https://thesprings.com.au/",
+  "paused": true,
+  "book_url": "https://thesprings.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "beresfield",
@@ -1986,11 +2115,13 @@
   "platform": "miclub",
   "host": "beresfield.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "holes": 18,
   "checked": "2026-11-06",
   "note": "11 holes. Online bookings are for 9-hole rounds.",
-  "par": 67
+  "par": 67,
+  "paused": true,
+  "book_url": "https://beresfield.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "tanilba-bay",
@@ -2002,12 +2133,14 @@
   "platform": "miclub",
   "host": "tanilbabay.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "par": 72,
   "holes": 18,
   "checked": "2026-11-06",
   "website": "https://tilligerryrslsports.com.au/",
-  "note": "The online sheet doesn't show prices, so green fees are paid at the club."
+  "note": "The online sheet doesn't show prices, so green fees are paid at the club.",
+  "paused": true,
+  "book_url": "https://tanilbabay.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "port-kembla",
@@ -2019,12 +2152,14 @@
   "platform": "miclub",
   "host": "portkembla.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "par": 72,
   "holes": 18,
   "checked": "2026-11-06",
   "website": "https://portkemblagolfclub.com.au/",
-  "phone": "(02) 4274 1159"
+  "phone": "(02) 4274 1159",
+  "paused": true,
+  "book_url": "https://portkembla.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "the-grange",
@@ -2036,12 +2171,14 @@
   "platform": "miclub",
   "host": "thegrange.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "par": 70,
   "holes": 18,
   "checked": "2026-11-06",
   "website": "https://thegrangegolfclub.com.au/",
-  "phone": "(02) 4261 1647"
+  "phone": "(02) 4261 1647",
+  "paused": true,
+  "book_url": "https://thegrange.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "gerringong",
@@ -2053,12 +2190,14 @@
   "platform": "miclub",
   "host": "gerringong.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "par": 72,
   "holes": 18,
   "checked": "2026-11-06",
   "website": "https://www.gerringonggolf.com.au/",
-  "phone": "(02) 4234 3333"
+  "phone": "(02) 4234 3333",
+  "paused": true,
+  "book_url": "https://gerringong.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "russell-vale",
@@ -2456,12 +2595,14 @@
   "platform": "miclub",
   "host": "gungahlin.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "website": "https://www.gungahlinlakesgolf.com.au/",
   "checked": "2026-11-08",
   "par": 72,
   "holes": 18,
-  "region": "act"
+  "region": "act",
+  "paused": true,
+  "book_url": "https://gungahlin.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "gold-creek",
@@ -2473,12 +2614,14 @@
   "platform": "miclub",
   "host": "goldcreek.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "website": "https://www.goldcreekcountryclub.com.au/",
   "checked": "2026-11-08",
   "par": 72,
   "holes": 18,
-  "region": "act"
+  "region": "act",
+  "paused": true,
+  "book_url": "https://goldcreek.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "belconnen",
@@ -2490,12 +2633,14 @@
   "platform": "miclub",
   "host": "belconnen.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "website": "https://www.burnsclub.com.au/play-golf/",
   "checked": "2026-11-08",
   "par": 72,
   "holes": 18,
-  "region": "act"
+  "region": "act",
+  "paused": true,
+  "book_url": "https://belconnen.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "federal",
@@ -2507,12 +2652,14 @@
   "platform": "miclub",
   "host": "federal.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "website": "https://www.federalgolf.com.au/",
   "checked": "2026-11-08",
   "par": 72,
   "holes": 18,
-  "region": "act"
+  "region": "act",
+  "paused": true,
+  "book_url": "https://federal.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "murrumbidgee",
@@ -2524,12 +2671,14 @@
   "platform": "miclub",
   "host": "murrumbidgee.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "website": "https://www.murrumbidgeegolf.com.au/",
   "checked": "2026-11-08",
   "par": 72,
   "holes": 18,
-  "region": "act"
+  "region": "act",
+  "paused": true,
+  "book_url": "https://murrumbidgee.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "goulburn",
@@ -2541,11 +2690,13 @@
   "platform": "miclub",
   "host": "goulburn.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "website": "https://www.goulburngolfclub.com.au/",
   "checked": "2026-11-08",
   "par": 71,
-  "holes": 18
+  "holes": 18,
+  "paused": true,
+  "book_url": "https://goulburn.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "yass",
@@ -2557,12 +2708,14 @@
   "platform": "miclub",
   "host": "yass.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "website": "http://yassgolfclub.com.au/",
   "checked": "2026-11-08",
   "par": 68,
   "holes": 18,
-  "region": "act"
+  "region": "act",
+  "paused": true,
+  "book_url": "https://yass.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "worrigee-links",
@@ -2574,11 +2727,13 @@
   "platform": "miclub",
   "host": "worrigeelinks.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "website": "https://www.worrigeelinks.com.au/",
   "checked": "2026-11-08",
   "par": 70,
-  "holes": 18
+  "holes": 18,
+  "paused": true,
+  "book_url": "https://worrigeelinks.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "mollymook",
@@ -2590,12 +2745,14 @@
   "platform": "miclub",
   "host": "mollymook.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "website": "https://www.mollymookgolf.com.au/",
   "checked": "2026-11-08",
   "par": 72,
   "holes": 18,
-  "note": "Two courses: the 18-hole Hilltop course (par 72) and the 9-hole Beachside course."
+  "note": "Two courses: the 18-hole Hilltop course (par 72) and the 9-hole Beachside course.",
+  "paused": true,
+  "book_url": "https://mollymook.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "moruya",
@@ -2607,11 +2764,13 @@
   "platform": "miclub",
   "host": "moruya.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "website": "https://www.moruyagolfclub.com.au/",
   "checked": "2026-11-08",
   "par": 71,
-  "holes": 18
+  "holes": 18,
+  "paused": true,
+  "book_url": "https://moruya.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "bermagui",
@@ -2623,11 +2782,13 @@
   "platform": "miclub",
   "host": "bermaguicc.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "website": "https://www.bermaguicountryclub.com.au/",
   "checked": "2026-11-08",
   "par": 72,
-  "holes": 18
+  "holes": 18,
+  "paused": true,
+  "book_url": "https://bermaguicc.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "tura-beach",
@@ -2639,11 +2800,13 @@
   "platform": "miclub",
   "host": "turabeach.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "website": "https://www.turabeachcountryclub.com.au/",
   "checked": "2026-11-08",
   "par": 73,
-  "holes": 18
+  "holes": 18,
+  "paused": true,
+  "book_url": "https://turabeach.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "eden",
@@ -2655,11 +2818,13 @@
   "platform": "miclub",
   "host": "edenfishermens.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "website": "https://edenfishermens.com.au/",
   "checked": "2026-11-08",
   "par": 71,
-  "holes": 18
+  "holes": 18,
+  "paused": true,
+  "book_url": "https://edenfishermens.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "nowra",
@@ -2703,10 +2868,12 @@
   "platform": "miclub",
   "host": "pmgcgolf.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "website": "https://pmgcgolf.com.au/",
   "checked": "2026-11-08",
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://pmgcgolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "canberra-public",
@@ -3023,9 +3190,11 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://mandalay.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "growling-frog",
@@ -3037,12 +3206,14 @@
   "platform": "miclub",
   "host": "growlingfroggc.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.growlingfroggolf.com.au/",
   "checked": "2026-11-08",
   "par": 72,
-  "holes": 18
+  "holes": 18,
+  "paused": true,
+  "book_url": "https://growlingfroggc.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "goonawarra",
@@ -3056,10 +3227,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.goonawarragolfclub.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://goonawarra.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "craigieburn",
@@ -3073,10 +3246,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://craigieburnsc.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://craigieburn.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "racv-healesville",
@@ -3090,9 +3265,11 @@
   "resource_id": 3000000,
   "par": 68,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://healesville.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "melton-valley",
@@ -3106,9 +3283,11 @@
   "resource_id": 3000000,
   "par": 71,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://meltonvalley.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "keilor",
@@ -3120,12 +3299,14 @@
   "platform": "miclub",
   "host": "keilorpublic.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.keilorgolf.com.au/",
   "checked": "2026-11-08",
   "par": 70,
-  "holes": 18
+  "holes": 18,
+  "paused": true,
+  "book_url": "https://keilorpublic.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "yering-meadows",
@@ -3139,10 +3320,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.yeringmeadows.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://yeringmeadows.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "warburton",
@@ -3156,10 +3339,12 @@
   "resource_id": 3000000,
   "par": 69,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.warburtongolf.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://warburton.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "medway",
@@ -3173,10 +3358,12 @@
   "resource_id": 3000000,
   "par": 70,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.medwaygolf.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://medway.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "eynesbury",
@@ -3188,12 +3375,14 @@
   "platform": "miclub",
   "host": "eynesbury.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.eynesburygolf.com.au/",
   "checked": "2026-11-08",
   "par": 72,
-  "holes": 18
+  "holes": 18,
+  "paused": true,
+  "book_url": "https://eynesbury.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "yarra-bend",
@@ -3207,9 +3396,11 @@
   "resource_id": 3000000,
   "par": 70,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://yarrabend.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "westgate",
@@ -3221,11 +3412,13 @@
   "platform": "miclub",
   "host": "westgate.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.westgategolfclub.com.au/",
   "checked": "2026-11-08",
-  "par": 64
+  "par": 64,
+  "paused": true,
+  "book_url": "https://westgate.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "eastwood",
@@ -3239,10 +3432,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.eastwoodgolf.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://eastwood.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "morack",
@@ -3254,10 +3449,12 @@
   "platform": "miclub",
   "host": "morack.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "checked": "2026-11-08",
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://morack.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "sanctuary-lakes",
@@ -3269,11 +3466,13 @@
   "platform": "miclub",
   "host": "sanctuarylakes.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "checked": "2026-11-08",
   "par": 72,
-  "holes": 18
+  "holes": 18,
+  "paused": true,
+  "book_url": "https://sanctuarylakes.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "rowville-lakes",
@@ -3287,10 +3486,12 @@
   "resource_id": 3000000,
   "par": 69,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.rowvillelakesgolf.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://rowvillelakes.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "cheltenham",
@@ -3302,10 +3503,12 @@
   "platform": "miclub",
   "host": "cheltenham.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.cheltenhamgolf.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://cheltenham.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "rossdale",
@@ -3319,10 +3522,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.rossdalegolf.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://rossdale.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "patterson-river",
@@ -3336,9 +3541,11 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://pattersonriver.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "garfield",
@@ -3352,10 +3559,12 @@
   "resource_id": 3000000,
   "par": 69,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.garfieldgolf.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://garfield.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "portarlington",
@@ -3369,9 +3578,11 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://portarlington.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "geelong",
@@ -3385,10 +3596,12 @@
   "resource_id": 3000000,
   "par": 33,
   "holes": 9,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://geelonggolf.com.au",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://geelong.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "settlers-run",
@@ -3402,10 +3615,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "http://www.settlersrun.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://settlersrun.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "east-geelong",
@@ -3417,12 +3632,14 @@
   "platform": "miclub",
   "host": "eastgeelong.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://eastgeelonggolfclub.com.au",
   "checked": "2026-11-08",
   "par": 70,
-  "holes": 18
+  "holes": 18,
+  "paused": true,
+  "book_url": "https://eastgeelong.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "clifton-springs",
@@ -3436,10 +3653,12 @@
   "resource_id": 3000000,
   "par": 71,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.cliftonspringsgolfclub.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://cliftonsprings.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "barwon-valley",
@@ -3453,10 +3672,12 @@
   "resource_id": 3000000,
   "par": 70,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://barwonvalleygolfclub.com.au",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://barwonvalleygc.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "curlewis",
@@ -3468,12 +3689,14 @@
   "platform": "miclub",
   "host": "curlewis.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://curlewisgolf.com.au/",
   "checked": "2026-11-08",
   "par": 71,
-  "holes": 18
+  "holes": 18,
+  "paused": true,
+  "book_url": "https://curlewis.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "queenscliff",
@@ -3487,10 +3710,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.queenscliffgolfclub.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://queenscliff.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "lonsdale-links",
@@ -3504,10 +3729,12 @@
   "resource_id": 3000000,
   "par": 70,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.lonsdalegc.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://lonsdale.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "the-sands-torquay",
@@ -3521,10 +3748,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://thesandstorquay.com",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://sands.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "portsea",
@@ -3538,10 +3767,12 @@
   "resource_id": 3000000,
   "par": 71,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.portseagolf.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://portsea.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "lang-lang",
@@ -3553,12 +3784,14 @@
   "platform": "miclub",
   "host": "langlang.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.langlanggolfclub.com.au/",
   "checked": "2026-11-08",
   "par": 70,
-  "holes": 18
+  "holes": 18,
+  "paused": true,
+  "book_url": "https://langlang.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "torquay",
@@ -3572,10 +3805,12 @@
   "resource_id": 3000000,
   "par": 71,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.torquaygolfclub.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://torquay.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "cerberus",
@@ -3587,10 +3822,12 @@
   "platform": "miclub",
   "host": "cerberus.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "checked": "2026-11-08",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://cerberus.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "rosebud",
@@ -3610,9 +3847,11 @@
   ],
   "par": 71,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://rosebud.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "rosebud-south",
@@ -3627,9 +3866,11 @@
   "part_of": "rosebud",
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://rosebud.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "the-dunes",
@@ -3649,10 +3890,12 @@
   ],
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.dunesgolf.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://dunes.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "the-dunes-cups",
@@ -3667,10 +3910,12 @@
   "part_of": "the-dunes",
   "par": 33,
   "holes": 9,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.dunesgolf.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://dunes.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "moonah-links",
@@ -3694,10 +3939,12 @@
   ],
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.moonahlinks.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://moonah.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "moonah-legends",
@@ -3712,10 +3959,12 @@
   "part_of": "moonah-links",
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.moonahlinks.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://moonah.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "phillip-island",
@@ -3727,12 +3976,14 @@
   "platform": "miclub",
   "host": "phillipislandgc.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.pigc.com.au/",
   "checked": "2026-11-08",
   "par": 72,
-  "holes": 18
+  "holes": 18,
+  "paused": true,
+  "book_url": "https://phillipislandgc.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "cape-schanck",
@@ -3744,12 +3995,14 @@
   "platform": "miclub",
   "host": "capeschanck.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.racv.com.au/travel-experiences/resorts/cape-schanck/golf.html",
   "checked": "2026-11-08",
   "par": 70,
-  "holes": 18
+  "holes": 18,
+  "paused": true,
+  "book_url": "https://capeschanck.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "flinders",
@@ -3763,10 +4016,12 @@
   "resource_id": 3000000,
   "par": 69,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.flindersgolfclub.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://flinders.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "bundoora-park",
@@ -3780,9 +4035,11 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://bundoorapark.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "spring-park",
@@ -3794,12 +4051,14 @@
   "platform": "miclub",
   "host": "springpark.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.springparkgolf.com.au/",
   "checked": "2026-11-08",
   "par": 34,
-  "holes": 9
+  "holes": 9,
+  "paused": true,
+  "book_url": "https://springpark.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "mount-martha",
@@ -3813,9 +4072,11 @@
   "resource_id": 3000000,
   "par": 70,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://mtmartha.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "13th-beach",
@@ -3839,10 +4100,12 @@
   ],
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "http://www.13thbeach.net/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://13thbeach.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "13th-beach-short",
@@ -3857,10 +4120,12 @@
   "part_of": "13th-beach",
   "par": 27,
   "holes": 9,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "http://www.13thbeach.net/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://13thbeach.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "13th-beach-creek",
@@ -3873,11 +4138,13 @@
   "host": "13thbeach.miclub.com.au",
   "resource_id": 3000000,
   "part_of": "13th-beach",
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "http://www.13thbeach.net/",
   "checked": "2026-11-08",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://13thbeach.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "werribee-park",
@@ -3891,10 +4158,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.werribeeparkgolf.com.au/cms/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://werribeepark.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "churchill-waverley",
@@ -3914,10 +4183,12 @@
   ],
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.waverleygolfclub.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://waverley.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "churchill-park",
@@ -3932,10 +4203,12 @@
   "part_of": "churchill-waverley",
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.waverleygolfclub.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://waverley.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "beaconhills",
@@ -3947,11 +4220,13 @@
   "platform": "miclub",
   "host": "beaconhills.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.beaconhillsgolf.com.au/",
   "checked": "2026-11-08",
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://beaconhills.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "devilbend",
@@ -3965,10 +4240,12 @@
   "resource_id": 3000000,
   "par": 71,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.devilbendgolf.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://devilbend.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "chirnside-park",
@@ -3980,11 +4257,13 @@
   "platform": "miclub",
   "host": "chirnsidepark.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.chirnsideparkcc.com.au/",
   "checked": "2026-11-08",
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://chirnsidepark.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "marysville",
@@ -3998,10 +4277,12 @@
   "resource_id": 3000000,
   "par": 71,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.marysvillegolfandbowls.com.au/",
-  "checked": "2026-11-08"
+  "checked": "2026-11-08",
+  "paused": true,
+  "book_url": "https://marysville.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "sandringham",
@@ -4666,10 +4947,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.centenaryparkgolfclub.org/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://centenaryparkgc.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "edithvale",
@@ -4702,9 +4985,11 @@
   "resource_id": 3000000,
   "par": 69,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://berwickmontuna.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "ranfurlie",
@@ -4731,10 +5016,12 @@
   "platform": "miclub",
   "host": "oceangrovegc.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "checked": "2026-11-09",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://oceangrovegc.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "st-leonards",
@@ -4776,10 +5063,12 @@
   "platform": "miclub",
   "host": "queensparkgc.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "checked": "2026-11-09",
-  "par": 66
+  "par": 66,
+  "paused": true,
+  "book_url": "https://queensparkgc.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "saint-andrews-beach",
@@ -4791,10 +5080,12 @@
   "platform": "miclub",
   "host": "standrews.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "checked": "2026-11-09",
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://standrews.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "safety-beach",
@@ -4887,9 +5178,11 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://www.gisbornegolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "yarrambat-park",
@@ -4903,9 +5196,11 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://www.yarrambatgolfclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "gardiners-run",
@@ -4977,10 +5272,12 @@
   "host": "northcotegc.miclub.com.au",
   "resource_id": 3000000,
   "holes": 9,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.northcotegolfclub.com/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://northcotegc.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "malvern-valley",
@@ -5077,10 +5374,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://www.morningtongolf.com.au/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://www.morningtongolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "mount-derrimut",
@@ -5094,10 +5393,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "website": "https://mtderrimut.com.au/cms/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://mtderrimut.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "riverside",
@@ -5138,12 +5439,14 @@
   "platform": "miclub",
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.noosagolf.com.au/",
   "checked": "2026-11-09",
   "host": "www.noosagolf.com.au",
-  "resource_id": 3000000
+  "resource_id": 3000000,
+  "paused": true,
+  "book_url": "https://www.noosagolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "noosa-springs",
@@ -5155,11 +5458,13 @@
   "platform": "miclub",
   "host": "noosasprings.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.noosasprings.com.au/",
   "checked": "2026-11-09",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://noosasprings.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "cooroy",
@@ -5201,10 +5506,12 @@
   "platform": "miclub",
   "host": "peregian.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "checked": "2026-11-09",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://peregian.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "palmer-coolum-beachside",
@@ -5231,12 +5538,14 @@
   "platform": "miclub",
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.mtcoolumgolf.com/",
   "checked": "2026-11-09",
   "host": "www.mtcoolumgolf.com",
-  "resource_id": 3000000
+  "resource_id": 3000000,
+  "paused": true,
+  "book_url": "https://www.mtcoolumgolf.com/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "nambour",
@@ -5250,10 +5559,12 @@
   "resource_id": 3000000,
   "par": 68,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.nambourgolfclub.com.au/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://nambour.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "maroochy-river",
@@ -5282,10 +5593,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.twinwatersgolfclub.com.au/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://twinwaters.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "headland",
@@ -5297,10 +5610,12 @@
   "platform": "miclub",
   "host": "headland.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "checked": "2026-11-09",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://headland.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "maleny",
@@ -5314,10 +5629,12 @@
   "resource_id": 3000000,
   "par": 69,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.malenygolfclub.com.au/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://maleny.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "glenview-par-3",
@@ -5343,11 +5660,13 @@
   "platform": "miclub",
   "host": "caloundra.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.caloundragolfclub.com.au/",
   "checked": "2026-11-09",
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://caloundra.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "pelican-waters",
@@ -5359,11 +5678,13 @@
   "platform": "miclub",
   "host": "pelicanwaters.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.pelicanwatersgolfclub.com.au/",
   "checked": "2026-11-09",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://pelicanwaters.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "beerwah",
@@ -5377,10 +5698,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.beerwahgolfclub.com.au/cms/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://beerwah.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "kilcoy",
@@ -5407,11 +5730,13 @@
   "platform": "miclub",
   "host": "woodford.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.woodfordgolfclub.com.au/",
   "checked": "2026-11-09",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://woodford.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "pacific-harbour",
@@ -5423,11 +5748,13 @@
   "platform": "miclub",
   "host": "pacificharbour.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.pacificharbourgolf.com.au/",
   "checked": "2026-11-09",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://pacificharbour.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "caboolture",
@@ -5437,12 +5764,14 @@
   "lon": 152.9216,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "checked": "2026-11-09",
   "host": "caboolture.miclub.com.au",
   "resource_id": 3000000,
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://caboolture.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "bribie-island",
@@ -5456,10 +5785,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "http://www.bribieislandgolfclub.com.au/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://bribieisland.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "pine-rivers",
@@ -5471,10 +5802,12 @@
   "platform": "miclub",
   "host": "pinerivers.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "checked": "2026-11-09",
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://pinerivers.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "esk",
@@ -5503,10 +5836,12 @@
   "resource_id": 3000000,
   "par": 71,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://redcliffegolf.com/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://redcliffe.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "one-mile",
@@ -5534,10 +5869,12 @@
   "platform": "miclub",
   "host": "sandgate.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.sandgategc.com.au/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://sandgate.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "wantima",
@@ -5549,10 +5886,12 @@
   "platform": "miclub",
   "host": "wantima.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "checked": "2026-11-09",
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://wantima.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "virginia",
@@ -5564,11 +5903,13 @@
   "platform": "miclub",
   "host": "virginia.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.virginiagolf.com.au/",
   "checked": "2026-11-09",
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://virginia.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "nudgee",
@@ -5580,11 +5921,13 @@
   "platform": "miclub",
   "host": "nudgee.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.nudgeegolf.com.au/",
   "checked": "2026-11-09",
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://nudgee.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "keperra",
@@ -5596,11 +5939,13 @@
   "platform": "miclub",
   "host": "keperra.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.keperragolf.com.au/",
   "checked": "2026-11-09",
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://keperra.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "royal-queensland",
@@ -5626,10 +5971,12 @@
   "platform": "miclub",
   "host": "ashgrove.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "checked": "2026-11-09",
-  "par": 68
+  "par": 68,
+  "paused": true,
+  "book_url": "https://ashgrove.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "bulimba",
@@ -5662,11 +6009,13 @@
   "platform": "miclub",
   "host": "wynnum.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.wynnumgolf.com.au/cms/",
   "checked": "2026-11-09",
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://wynnum.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "lowood-district",
@@ -5680,10 +6029,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.lowoodgolfclub.com.au/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://lowood.1golf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "minnippi-range",
@@ -5695,10 +6046,12 @@
   "platform": "miclub",
   "host": "minnippi.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "checked": "2026-11-09",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://minnippi.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "north-stradbroke-island",
@@ -5779,10 +6132,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.pacificgolf.com.au/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://pacificgolf.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "brisbane",
@@ -5826,12 +6181,14 @@
   "lon": 152.8299,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "checked": "2026-11-09",
   "host": "brisbaneriver.miclub.com.au",
   "resource_id": 3000000,
-  "par": 66
+  "par": 66,
+  "paused": true,
+  "book_url": "https://brisbaneriver.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "mcleod",
@@ -5845,10 +6202,12 @@
   "resource_id": 3000000,
   "par": 71,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.mcleodgolf.com.au/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://mcleod.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "corinda",
@@ -5904,11 +6263,13 @@
   "platform": "miclub",
   "host": "oxley.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.oxleygolfclub.com.au/",
   "checked": "2026-11-09",
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://oxley.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "gailes",
@@ -5920,11 +6281,13 @@
   "platform": "miclub",
   "host": "gailes.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.gailesgolf.com.au/",
   "checked": "2026-11-09",
-  "par": 73
+  "par": 73,
+  "paused": true,
+  "book_url": "https://gailes.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "redland-bay",
@@ -5936,11 +6299,13 @@
   "platform": "miclub",
   "host": "redlandbay.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.redlandbaygolf.com.au/",
   "checked": "2026-11-09",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://redlandbay.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "wolston-park",
@@ -5985,11 +6350,13 @@
   "platform": "miclub",
   "host": "ipswich.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "http://www.ipswichgolf.org.au",
   "checked": "2026-11-09",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://ipswich.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "rosewood",
@@ -6030,12 +6397,14 @@
   "platform": "miclub",
   "host": "meadowbrook.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://meadowbrookgolfclub.com.au/",
   "checked": "2026-11-09",
   "note": "27 holes played as three nines. An 18-hole round uses two of them, so the tee shown tells you where you start.",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://meadowbrook.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "brookwater",
@@ -6049,10 +6418,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.brookwatergolf.com.au",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://brookwater.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "riverlakes",
@@ -6082,11 +6453,13 @@
   "platform": "miclub",
   "host": "carbrook.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://carbrookgolfclub.com.au/home.php",
   "checked": "2026-11-09",
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://carbrook.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "mount-warren-park",
@@ -6176,11 +6549,13 @@
   "platform": "miclub",
   "host": "linkshopeisland.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.linkshopeisland.com.au/",
   "checked": "2026-11-09",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://linkshopeisland.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "helensvale",
@@ -6226,10 +6601,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://theclubparkwood.com.au/pages/parkwood-golf-club",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://parkwood.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "mt-tamborine",
@@ -6269,11 +6646,13 @@
   "platform": "miclub",
   "host": "beaudesert.1golf.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.beaudesertgolf.com.au/",
   "checked": "2026-11-09",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://beaudesert.1golf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "racv-royal-pines",
@@ -6285,12 +6664,14 @@
   "platform": "miclub",
   "host": "royalpines.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "http://www.racv.com.au/wps/wcm/connect/resorts/racv+resorts/racv+royal+pines+resort",
   "checked": "2026-11-09",
   "note": "27 holes played as three nines. An 18-hole round uses two of them, so the tee shown tells you where you start.",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://royalpines.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "boonah",
@@ -6319,10 +6700,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://emeraldlakesgolf.com.au/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://emeraldlakes.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "grand",
@@ -6350,10 +6733,12 @@
   "resource_id": 3000000,
   "par": 72,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.palmmeadows.com.au/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://palmmeadows.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "surfers-paradise",
@@ -6367,10 +6752,12 @@
   "resource_id": 3000000,
   "par": 71,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.surfersparadisegolfclub.com.au/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://surfersparadise.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "canungra",
@@ -6396,11 +6783,13 @@
   "platform": "miclub",
   "host": "lakelandsgc.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.lakelandsgolfclub.com.au/",
   "checked": "2026-11-09",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://lakelandsgc.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "palmer-colonial",
@@ -6410,12 +6799,14 @@
   "lon": 153.3906,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "checked": "2026-11-09",
   "host": "www.palmergolf.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://www.palmergolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "gold-coast-burleigh",
@@ -6442,10 +6833,12 @@
   "platform": "miclub",
   "host": "kooralbynvalley.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "checked": "2026-11-09",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://kooralbynvalley.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "glades",
@@ -6472,14 +6865,16 @@
   "lon": 153.4003,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.palmergolf.com.au/",
   "checked": "2026-11-09",
   "host": "www.palmergolf.com.au",
   "resource_id": 3000001,
   "note": "Formerly Robina Woods. Books on the same Palmer Golf site as Palmer Colonial.",
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://www.palmergolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000001&selectedDate={iso_date}"
  },
  {
   "id": "boomerang-hills",
@@ -6489,13 +6884,15 @@
   "lon": 153.3197,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://boomeranghills.com.au/",
   "checked": "2026-11-09",
   "host": "boomerangfarm.miclub.com.au",
   "resource_id": 3000000,
-  "par": 67
+  "par": 67,
+  "paused": true,
+  "book_url": "https://boomerangfarm.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "cliff-douglas-tally-valley",
@@ -6557,11 +6954,13 @@
     "to": "coolangatta-tweed-heads-river"
    }
   ],
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.cooltweedgolf.com.au",
   "checked": "2026-11-09",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://coolangatta.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "coolangatta-tweed-heads-river",
@@ -6574,11 +6973,13 @@
   "host": "coolangatta.miclub.com.au",
   "resource_id": 3000000,
   "part_of": "coolangatta-tweed-heads",
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.cooltweedgolf.com.au",
   "checked": "2026-11-09",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://coolangatta.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "banora",
@@ -6621,10 +7022,12 @@
   "resource_id": 3000000,
   "par": 71,
   "holes": 18,
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "website": "https://www.murwillumbahgolfclub.com.au/",
-  "checked": "2026-11-09"
+  "checked": "2026-11-09",
+  "paused": true,
+  "book_url": "https://murwillumbah.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "waroona",
@@ -6650,11 +7053,13 @@
   "platform": "miclub",
   "host": "pinjarra.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "website": "https://www.pinjarragolf.com.au/",
   "checked": "2026-11-10",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://pinjarra.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "the-cut",
@@ -6666,11 +7071,13 @@
   "platform": "miclub",
   "host": "thecut.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "website": "https://the-cut.com.au/",
   "checked": "2026-11-10",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://thecut.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "mandurah",
@@ -6695,11 +7102,13 @@
   "platform": "miclub",
   "host": "meadowsprings.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "website": "https://www.msgcc.com.au/",
   "checked": "2026-11-10",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://meadowsprings.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "secret-harbour",
@@ -6711,11 +7120,13 @@
   "platform": "miclub",
   "host": "secretharbour.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "website": "https://www.secretsgolf.com.au/",
   "checked": "2026-11-10",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://secretharbour.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "kennedy-bay",
@@ -6727,11 +7138,13 @@
   "platform": "miclub",
   "host": "kennedybay.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "website": "https://www.kennedybay.com.au/",
   "checked": "2026-11-10",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://kennedybay.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "serpentine",
@@ -6758,11 +7171,13 @@
   "platform": "miclub",
   "host": "rockingham.miclub.com.au",
   "resource_id": 3900000,
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "website": "https://www.rockinghamgolfclub.com.au/",
   "checked": "2026-11-10",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://rockingham.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3900000&selectedDate={iso_date}"
  },
  {
   "id": "kwinana",
@@ -6774,11 +7189,13 @@
   "platform": "miclub",
   "host": "kwinana.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "website": "https://www.kwinanagolfclub.com.au/",
   "checked": "2026-11-10",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://kwinana.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "marri-park",
@@ -6832,14 +7249,16 @@
   "lon": 115.9318,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "website": "https://www.gosnellsgc.com.au/",
   "checked": "2026-11-11",
   "host": "www.gosnellsgc.com.au",
   "resource_id": 3000000,
   "note": "Visitors play on Mondays, timesheet permitting.",
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://www.gosnellsgc.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "melville-glades",
@@ -6880,12 +7299,14 @@
   "platform": "miclub",
   "host": "fremantlepublic.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "website": "https://fremantlegolfcourse.com/",
   "checked": "2026-11-10",
   "par": 34,
-  "holes": 9
+  "holes": 9,
+  "paused": true,
+  "book_url": "https://fremantlepublic.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "whaleback",
@@ -6897,11 +7318,13 @@
   "platform": "miclub",
   "host": "whaleback.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "website": "https://www.whalebackgolfcourse.com.au/cms/",
   "checked": "2026-11-10",
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://whaleback.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "pickering-brook",
@@ -6926,11 +7349,13 @@
   "platform": "miclub",
   "host": "mosman.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "checked": "2026-11-10",
   "par": 36,
-  "holes": 9
+  "holes": 9,
+  "paused": true,
+  "book_url": "https://mosman.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "point-walter",
@@ -6942,12 +7367,14 @@
   "platform": "miclub",
   "host": "pointwalter.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "website": "https://pointwaltergolf.com.au/",
   "checked": "2026-11-10",
   "par": 35,
-  "holes": 9
+  "holes": 9,
+  "paused": true,
+  "book_url": "https://pointwalter.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "collier-park",
@@ -6959,12 +7386,14 @@
   "platform": "miclub",
   "host": "collierpark.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "note": "27 holes played as three nines. An 18-hole round uses two of them, so the tee shown tells you where you start.",
   "region": "wa",
   "website": "https://www.collierparkgolf.com.au/",
   "checked": "2026-11-10",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://collierpark.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "seaview",
@@ -6989,10 +7418,12 @@
   "platform": "miclub",
   "host": "hartfield.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "checked": "2026-11-10",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://hartfield.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "rottnest",
@@ -7077,11 +7508,13 @@
   "platform": "miclub",
   "host": "maylandsembleton.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "website": "https://www.maylandsgolf.com.au/",
   "checked": "2026-11-10",
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://maylandsembleton.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "hillview",
@@ -7207,10 +7640,12 @@
   "platform": "miclub",
   "host": "marangaroo.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "checked": "2026-11-10",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://marangaroo.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "lakelands-wa",
@@ -7237,12 +7672,14 @@
   "platform": "miclub",
   "host": "thevines.miclub.com.au",
   "resource_id": 3000010,
-  "enabled": true,
+  "enabled": false,
   "note": "Visitor times shown are for the Championship Course. Ask the club about the Lakes Course.",
   "region": "wa",
   "website": "https://www.vines.com.au/golf",
   "checked": "2026-11-10",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://thevines.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000010&selectedDate={iso_date}"
  },
  {
   "id": "joondalup",
@@ -7254,12 +7691,14 @@
   "platform": "miclub",
   "host": "joondalup.miclub.com.au",
   "resource_id": 3900000,
-  "enabled": true,
+  "enabled": false,
   "note": "27 holes played as three nines. An 18-hole round uses two of them, so the tee shown tells you where you start.",
   "region": "wa",
   "website": "https://joondalupresort.com.au/golf/",
   "checked": "2026-11-10",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://joondalup.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3900000&selectedDate={iso_date}"
  },
  {
   "id": "carramar",
@@ -7271,11 +7710,13 @@
   "platform": "miclub",
   "host": "carramar.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "website": "https://www.carramargolf.com.au/",
   "checked": "2026-11-10",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://carramar.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "wanneroo",
@@ -7302,11 +7743,13 @@
   "platform": "miclub",
   "host": "chequers.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "website": "https://chequersgolf.org/",
   "checked": "2026-11-10",
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://chequers.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "sun-city",
@@ -7318,11 +7761,13 @@
   "platform": "miclub",
   "host": "suncity.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "website": "https://www.suncitycountryclub.com.au/",
   "checked": "2026-11-10",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://suncity.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "yanchep",
@@ -7378,10 +7823,12 @@
   "platform": "miclub",
   "host": "flagstaffhill.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "sa",
   "checked": "2026-11-11",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://flagstaffhill.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "mawson-lakes",
@@ -7393,13 +7840,15 @@
   "platform": "miclub",
   "host": "mawsonlakes.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "sa",
   "checked": "2026-11-11",
   "website": "https://www.mawsonlakesgolfclub.com.au/",
   "phone": "(08) 8262 1628",
   "par": 35,
-  "holes": 9
+  "holes": 9,
+  "paused": true,
+  "book_url": "https://mawsonlakes.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "mount-compass",
@@ -7411,12 +7860,14 @@
   "platform": "miclub",
   "host": "mtcompass.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "sa",
   "checked": "2026-11-11",
   "website": "https://mcgc.com.au/",
   "phone": "(08) 8556 8500",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://mtcompass.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "north-adelaide-north",
@@ -7428,7 +7879,7 @@
   "platform": "miclub",
   "host": "northadelaide.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "sa",
   "checked": "2026-11-11",
   "split": [
@@ -7441,7 +7892,9 @@
   "phone": "(08) 8203 7888",
   "par": 44,
   "holes": 13,
-  "note": "A 13-hole course, par 44, 2,540 m."
+  "note": "A 13-hole course, par 44, 2,540 m.",
+  "paused": true,
+  "book_url": "https://northadelaide.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "north-adelaide-south",
@@ -7468,14 +7921,16 @@
   "platform": "miclub",
   "host": "northadelaide.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "sa",
   "checked": "2026-11-11",
   "part_of": "north-adelaide-north",
   "website": "https://northadelaidegolf.com.au/",
   "phone": "(08) 8203 7888",
   "par": 54,
-  "holes": 18
+  "holes": 18,
+  "paused": true,
+  "book_url": "https://northadelaide.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "sandy-creek",
@@ -7487,12 +7942,14 @@
   "platform": "miclub",
   "host": "sandycreek.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "sa",
   "checked": "2026-11-11",
   "website": "https://www.sandycreekgolf.com.au/",
   "phone": "(08) 8524 4231",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://sandycreek.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "south-lakes",
@@ -7504,12 +7961,14 @@
   "platform": "miclub",
   "host": "southlakes.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "sa",
   "checked": "2026-11-11",
   "website": "https://www.southlakesgolf.com.au/",
   "phone": "(08) 8555 2299",
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://southlakes.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "tanunda-pines",
@@ -7521,12 +7980,14 @@
   "platform": "miclub",
   "host": "tanundapines.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "sa",
   "checked": "2026-11-11",
   "website": "https://www.tanundapines.com.au/",
   "phone": "(08) 8563 1200",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://tanundapines.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "victor-harbor",
@@ -7538,12 +7999,14 @@
   "platform": "miclub",
   "host": "victorharbor.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "sa",
   "checked": "2026-11-11",
   "website": "https://www.victorharborgolf.com.au/",
   "phone": "(08) 8552 1713",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://victorharbor.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "willunga",
@@ -7555,11 +8018,13 @@
   "platform": "miclub",
   "host": "willunga.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "sa",
   "checked": "2026-11-11",
   "website": "https://www.willungagolf.com.au/",
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://willunga.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "west-beach-parks",
@@ -7571,12 +8036,14 @@
   "platform": "miclub",
   "host": "westbeachparks.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "sa",
   "checked": "2026-11-11",
   "website": "https://www.westbeachparksgolf.com.au/",
   "phone": "(08) 8356 4811",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://westbeachparks.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "seacliff",
@@ -7588,13 +8055,15 @@
   "platform": "miclub",
   "host": "seacliff.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "sa",
   "checked": "2026-11-11",
   "website": "https://www.seacliffgolfclub.com.au/",
   "phone": "(08) 8298 7454",
   "holes": 9,
-  "par": 36
+  "par": 36,
+  "paused": true,
+  "book_url": "https://seacliff.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "mount-osmond",
@@ -7606,10 +8075,12 @@
   "platform": "miclub",
   "host": "mtosmond.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "sa",
   "checked": "2026-11-11",
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://mtosmond.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "aston-hills",
@@ -7621,11 +8092,13 @@
   "platform": "miclub",
   "host": "astonhills.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "sa",
   "checked": "2026-11-11",
   "note": "Formerly Mt Barker-Hahndorf Golf Club.",
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://astonhills.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "vines-reynella",
@@ -7637,12 +8110,14 @@
   "platform": "miclub",
   "host": "vinesgc.miclub.com.au",
   "resource_id": 3000000,
-  "enabled": true,
+  "enabled": false,
   "region": "sa",
   "checked": "2026-11-11",
   "website": "https://vinesgc.miclub.com.au/",
   "phone": "(08) 8381 1822",
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://vinesgc.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "little-para",
@@ -8136,14 +8611,16 @@
   "lon": 138.2507,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "sa",
   "checked": "2026-11-11",
   "phone": "(08) 8598 2415",
   "host": "ntwc.miclub.com.au",
   "resource_id": 3000000,
   "website": "https://newterry.com.au/",
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://ntwc.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "kingston-beach",
@@ -8153,14 +8630,16 @@
   "lon": 147.3199,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "tas",
   "checked": "2026-11-11",
   "host": "kbgc.miclub.com.au",
   "resource_id": 3000000,
   "website": "https://www.kbgc.com.au/",
   "phone": "(03) 6229 4298",
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://kbgc.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "north-west-bay",
@@ -8170,14 +8649,16 @@
   "lon": 147.2804,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "tas",
   "checked": "2026-11-11",
   "host": "nwbgc.1golf.com.au",
   "resource_id": 3000000,
   "website": "https://northwestbaygolfclub.com.au/",
   "phone": "(03) 6267 2166",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://nwbgc.1golf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "ratho-farm",
@@ -8521,12 +9002,14 @@
   "lon": 146.3546,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "tas",
   "checked": "2026-11-12",
   "host": "devonport.miclub.com.au",
   "resource_id": 3000000,
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://devonport.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "riverside-tas",
@@ -8536,14 +9019,16 @@
   "lon": 147.1068,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "tas",
   "checked": "2026-11-12",
   "website": "https://riversidegolf.com.au/",
   "phone": "(03) 6327 4043",
   "host": "riversidetas.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://riversidetas.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "darwin-golf",
@@ -8553,14 +9038,16 @@
   "lon": 130.8959,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "nt",
   "checked": "2026-11-12",
   "website": "https://www.darwingolfclub.com.au",
   "phone": "(08) 8927 1322",
   "host": "darwin.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://darwin.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "palmerston-nt",
@@ -8570,14 +9057,16 @@
   "lon": 130.9731,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "nt",
   "checked": "2026-11-12",
   "website": "https://www.palmerstongolfcourse.com.au/",
   "phone": "(08) 8932 2681",
   "host": "palmerston.miclub.com.au",
   "resource_id": 3000000,
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://palmerston.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "humpty-doo",
@@ -8587,7 +9076,7 @@
   "lon": 131.1394,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "nt",
   "checked": "2026-11-12",
   "website": "https://www.humptydoogolfclub.com.au/",
@@ -8595,7 +9084,9 @@
   "host": "humptydoo.1golf.com.au",
   "resource_id": 3000000,
   "par": 72,
-  "greens": 9
+  "greens": 9,
+  "paused": true,
+  "book_url": "https://humptydoo.1golf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "katherine-nt",
@@ -8605,7 +9096,7 @@
   "lon": 132.2623,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "nt",
   "checked": "2026-11-12",
   "website": "https://www.katherinecountryclub.com.au/",
@@ -8613,7 +9104,9 @@
   "host": "katherine.1golf.com.au",
   "resource_id": 3000000,
   "par": 72,
-  "greens": 9
+  "greens": 9,
+  "paused": true,
+  "book_url": "https://katherine.1golf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "alice-springs",
@@ -8623,13 +9116,15 @@
   "lon": 133.8865,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "nt",
   "checked": "2026-11-12",
   "website": "https://www.alicespringsgolfclub.com.au/",
   "host": "alicesprings.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://alicesprings.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "ballarat",
@@ -8639,14 +9134,16 @@
   "lon": 143.8076,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "checked": "2026-11-12",
   "website": "https://www.ballaratgolfclub.com.au/",
   "phone": "(03) 5338 3000",
   "host": "ballarat.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://ballarat.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "midlands-ballarat",
@@ -8656,14 +9153,16 @@
   "lon": 143.8544,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "checked": "2026-11-12",
   "website": "https://www.midlandsgolfclub.com.au/",
   "phone": "(03) 5331 4400",
   "host": "midlands.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://midlands.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "racv-goldfields",
@@ -8673,13 +9172,15 @@
   "lon": 143.8938,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "checked": "2026-11-12",
   "website": "https://www.racv.com.au/travel-experiences/resorts/goldfields.html",
   "host": "racvgoldfields.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://racvgoldfields.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "buninyong",
@@ -8709,14 +9210,16 @@
   "lon": 144.5,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "checked": "2026-11-12",
   "website": "http://www.axedalegc.com.au/",
   "phone": "(03) 5439 7243",
   "host": "axedale.miclub.com.au",
   "resource_id": 3000000,
-  "par": 69
+  "par": 69,
+  "paused": true,
+  "book_url": "https://axedale.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "belvoir-park",
@@ -8726,14 +9229,16 @@
   "lon": 144.1988,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "checked": "2026-11-12",
   "website": "https://www.belvoirparkgc.com",
   "phone": "(03) 5435 3370",
   "host": "belvoirpark.1golf.com.au",
   "resource_id": 3000000,
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://belvoirpark.1golf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "bendigo",
@@ -8743,14 +9248,16 @@
   "lon": 144.3232,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "checked": "2026-11-12",
   "website": "https://www.bendigogolfclub.com.au/",
   "phone": "(03) 5448 4206",
   "host": "bendigo.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://bendigo.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "bunbury",
@@ -8760,12 +9267,14 @@
   "lon": 115.7111,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "checked": "2026-11-12",
   "host": "bunbury.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://bunbury.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "harvey-wa",
@@ -8775,14 +9284,16 @@
   "lon": 115.7903,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "checked": "2026-11-12",
   "website": "https://www.harveygolfclub.com.au/",
   "phone": "(08) 9729 1273",
   "host": "harvey.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://harvey.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "busselton",
@@ -8792,13 +9303,15 @@
   "lon": 115.3652,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "checked": "2026-11-12",
   "website": "https://www.busseltongolf.com.au/",
   "host": "busselton.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://busselton.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "dunsborough-lakes",
@@ -8808,14 +9321,16 @@
   "lon": 115.1134,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "checked": "2026-11-12",
   "website": "https://www.dunsboroughlakesgolfclub.com.au/",
   "phone": "(08) 9756 8733",
   "host": "dunsborough.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://dunsborough.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "margaret-river",
@@ -8825,12 +9340,14 @@
   "lon": 115.0154,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "checked": "2026-11-12",
   "host": "margaretriver.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://margaretriver.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "cairns",
@@ -8840,14 +9357,16 @@
   "lon": 145.7501,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "checked": "2026-11-12",
   "website": "https://cairnsgolfclub.com.au",
   "phone": "(07) 4037 6700",
   "host": "cairns.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://cairns.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "half-moon-bay",
@@ -8877,13 +9396,15 @@
   "lon": 146.8036,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "checked": "2026-11-12",
   "website": "https://www.townsvillegolfclub.com.au/",
   "host": "townsville.miclub.com.au",
   "resource_id": 3000000,
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://townsville.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "mackay",
@@ -8893,14 +9414,16 @@
   "lon": 149.1611,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "checked": "2026-11-12",
   "website": "https://www.mackaygolf.com.au/",
   "phone": "(07) 4942 1521",
   "host": "mackay.miclub.com.au",
   "resource_id": 3000000,
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://mackay.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "toowoomba",
@@ -8910,14 +9433,16 @@
   "lon": 151.9724,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "checked": "2026-11-12",
   "website": "https://www.toowoombagolfclub.com.au/",
   "phone": "(07) 4635 1219",
   "host": "toowoomba.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://toowoomba.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "city-toowoomba",
@@ -8927,13 +9452,15 @@
   "lon": 151.9452,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "qld",
   "checked": "2026-11-12",
   "website": "https://www.citygolf.com.au/",
   "host": "city.miclub.com.au",
   "resource_id": 3000000,
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://city.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "mareeba",
@@ -8962,14 +9489,16 @@
   "lon": 153.1149,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "nsw",
   "checked": "2026-11-12",
   "website": "https://www.coffsharbourgolfclub.com.au/",
   "phone": "(02) 6652 3244",
   "host": "coffsharbour.miclub.com.au",
   "resource_id": 3000000,
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://coffsharbour.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "bonville",
@@ -8979,13 +9508,15 @@
   "lon": 153.0349,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "nsw",
   "checked": "2026-11-12",
   "website": "https://www.bonvillegolf.com.au/",
   "host": "bonville.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://bonville.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "port-macquarie",
@@ -8995,12 +9526,14 @@
   "lon": 152.9145,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "nsw",
   "checked": "2026-11-12",
   "host": "portmacquarie.miclub.com.au",
   "resource_id": 3000000,
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://portmacquarie.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "howlong",
@@ -9010,14 +9543,16 @@
   "lon": 146.6464,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "nsw",
   "checked": "2026-11-12",
   "website": "https://www.howlonggolf.com.au/",
   "phone": "(02) 6026 5588",
   "host": "howlong.miclub.com.au",
   "resource_id": 3000000,
-  "par": 70
+  "par": 70,
+  "paused": true,
+  "book_url": "https://howlong.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "albury",
@@ -9288,12 +9823,14 @@
   "lon": 144.2718,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "vic",
   "checked": "2026-11-13",
   "host": "www.neangarparkgc.com",
   "resource_id": 3000000,
-  "par": 71
+  "par": 71,
+  "paused": true,
+  "book_url": "https://www.neangarparkgc.com/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "quarry-hill",
@@ -9336,14 +9873,16 @@
   "lon": 115.6,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "wa",
   "checked": "2026-11-13",
   "website": "https://capelgolfclub.org.au/",
   "phone": "(08) 9795 7033",
   "host": "capel.miclub.com.au",
   "resource_id": 3000000,
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://capel.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "donnybrook",
@@ -9788,7 +10327,7 @@
   "lon": 147.1117,
   "status": "online",
   "platform": "miclub",
-  "enabled": true,
+  "enabled": false,
   "region": "tas",
   "checked": "2026-11-13",
   "website": "https://www.countryclubtasmania.com.au/",
@@ -9796,7 +10335,9 @@
   "host": "cctasmania.miclub.com.au",
   "resource_id": 3000000,
   "note": "Its online tee sheet shows no times before 4 December 2026.",
-  "par": 72
+  "par": 72,
+  "paused": true,
+  "book_url": "https://cctasmania.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000&selectedDate={iso_date}"
  },
  {
   "id": "deloraine",

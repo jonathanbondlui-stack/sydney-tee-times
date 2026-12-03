@@ -1028,6 +1028,38 @@ def drop_old_feeds():
         except OSError:
             pass
 
+def drop_paused(courses):
+    """Take paused clubs (see pause.py) out of every published file, so their earlier times,
+    release log and peeks go at the next refresh even if it then fails."""
+    off = {c["id"] for c in courses if c.get("paused")}
+    if not off:
+        return
+    for r in REGIONS:
+        for far in (False, True):
+            feed = _load_site(feed_name(r, far))
+            rows = unpack(feed) if feed else []
+            mine = [x for x in rows if x["course"] not in off]
+            if not feed or (len(mine) == len(rows) and not off & ({*feed.get("read", {})} | {*feed.get("kept", {})})):
+                continue
+            out = {"generated_at": feed["generated_at"], **pack(mine)}
+            for k in ("kept", "read"):
+                if k in feed:
+                    out[k] = {c: v for c, v in feed[k].items() if c not in off}
+            _save_site(feed_name(r, far), out)
+    log = _load_site(RELEASES_FILE)
+    if log:
+        log["events"] = [e for e in log.get("events", []) if e.get("c") not in off]
+        for k in ("out", "looked"):
+            if k in log:
+                log[k] = {c: v for c, v in log[k].items() if c not in off}
+        _save_site(RELEASES_FILE, log)
+    peak = _load_site(PEAKS_FILE)
+    if off & set(peak):
+        _save_site(PEAKS_FILE, {c: v for c, v in peak.items() if c not in off})
+    b = load_beyond()
+    if off & (set(b["read"]) | set(b["times"])):
+        _save_site(BEYOND_FILE, {k: {c: v for c, v in d.items() if c not in off} for k, d in b.items()})
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--calendar", help="test the calendar parser on a saved page")
@@ -1055,6 +1087,7 @@ def main():
         print(json.dumps(parse_miclub_timesheet(open(a.timesheet, encoding="utf-8").read(), by[a.course], a.date, g), indent=1)); return
 
     today = dt.date.today()
+    drop_paused(courses)
     load_resting()
     try:
         run(courses, today)

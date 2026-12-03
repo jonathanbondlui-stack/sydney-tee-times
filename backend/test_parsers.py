@@ -237,3 +237,16 @@ rows = [row("wakehurst", "2026-12-14", t) for t in ("06:00", "06:08", "06:16", "
 got = bf.find_releases(rows, {"wakehurst"}, prevb, {}, {}, pcs, now=later, peek_read=beyond["read"])
 assert [(e["d"], e["n"], e["since"][11:16]) for e in got] == [("2026-12-14", 4, "09:00")], got  # 12-17 wasn't peeked before
 print("peek tests passed")
+
+# Pausing a platform: its clubs aren't read and get a link, and resuming puts everything back.
+import copy
+from pause import pause, resume
+from build_feed import live_clubs
+zcs = [{"id": "a", "platform": "miclub", "enabled": True, "host": "a.example", "resource_id": 1},
+       {"id": "b", "platform": "miclub", "enabled": True, "host": "b.example", "resource_id": 1, "book_url": "https://b.example/book"},
+       {"id": "c", "platform": "miclub", "enabled": False, "host": "c.example", "resource_id": 1},
+       {"id": "d", "platform": "golfnow", "enabled": True, "host": "d.example"}]
+zwas = copy.deepcopy(zcs)
+assert pause(zcs, "miclub") == 2 and [c["id"] for c in live_clubs(zcs)] == ["d"]
+assert "{iso_date}" in zcs[0]["book_url"] and zcs[1]["book_url"] == "https://b.example/book" and "paused" not in zcs[2]
+assert resume(zcs, "miclub") == 2 and zcs == zwas
