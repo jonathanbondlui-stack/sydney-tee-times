@@ -110,6 +110,11 @@ a.chip:hover{border-color:var(--accent)}.chip b{font:700 18px/1.1 "Bricolage Gro
 .mp span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;background:#1F6B3A;color:#fff;border:2px solid #fff;border-radius:999px;padding:2px 7px;font:700 12px/1.2 "Hanken Grotesk",sans-serif;box-shadow:0 1px 4px rgba(0,0,0,.35);cursor:pointer}
 .mp:hover span{background:#174F2B}
 #map .leaflet-tooltip.mc{background:none;border:0;box-shadow:none;color:#fff;font-weight:700;font-size:11px;padding:0}#map .leaflet-tooltip.mc::before{display:none}
+.sites{margin:22px 0 18px}.sites h2{font:700 22px/1.2 "Bricolage Grotesque",sans-serif;margin:0 0 2px}.sites .sub{margin:0 0 12px;font-size:14px}
+.sites ul{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.sites li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}.sites li:last-child{border-bottom:0}
+.sites .nm{font-weight:600}.sites .mt{font-size:14px;color:var(--mute)}.sites a.go{margin:0;white-space:nowrap}
+.tosites{color:var(--accent);font-weight:600;font-size:14px;white-space:nowrap}
 .dh{font:700 18px/1.2 "Bricolage Grotesque",system-ui,sans-serif;margin:24px 0 10px}
 .dg summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}.dg summary::-webkit-details-marker{display:none}
 .dg summary::before{content:"";width:8px;height:8px;border:solid var(--mute);border-width:0 2px 2px 0;transform:rotate(-45deg);margin-right:4px;flex:none;align-self:center;transition:transform .15s}.dg[open] summary::before{transform:rotate(45deg)}
@@ -155,7 +160,7 @@ a.picked{border-color:var(--accent)!important;box-shadow:0 0 0 1px var(--accent)
   <div class="brand">Tee Time Finder</div>
   <div class="note" id="note" hidden></div>
   <h1>Tee times across <span id="city">Sydney</span> and beyond, in one search</h1>
-  <p class="sub">Live times from <span id="ncourses">80+</span> courses <span id="span">from Coffs Harbour and Port Macquarie down the coast to Eden, inland to Goulburn, and around Albury–Wodonga</span>. Courses you can’t book online are listed below, with how to play there.</p>
+  <p class="sub" id="lede"><span id="ncl">Live times from <span id="ncourses">80+</span> courses</span> <span id="span">from Coffs Harbour and Port Macquarie down the coast to Eden, inland to Goulburn, and around Albury–Wodonga</span>. <span id="lede2">Other courses open their own booking page, or say how to play there.</span></p>
   <div class="days" id="days" role="group" aria-label="Choose a day"></div>
   <div class="dayopts">
   <label class="multi"><input type="checkbox" id="multi"> Search several days at once</label>
@@ -188,6 +193,7 @@ a.picked{border-color:var(--accent)!important;box-shadow:0 0 0 1px var(--accent)
   <div id="map" hidden></div>
   <div id="list"></div>
   <button class="more" id="more" hidden>Show more</button>
+  <section class="sites" id="sites" hidden aria-label="Courses to check on the club's site"></section>
   <p class="sub" style="font-size:13px;margin-top:12px">“Championship courses only” shows full 18-hole courses of par 70 or more. “18 holes” includes twilight rates, and only shows tee times that leave about 4¼ hours before sunset, so you can finish. Your filter choices are remembered on this device. Suburb list and search from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors.</p>
   <p class="sub" style="font-size:13px">Want to be first? See <a href="releases.html">when each course puts up its times</a>.</p>
   <section id="dir" aria-label="Courses without online tee times"><h2>Other courses nearby</h2>
@@ -517,7 +523,7 @@ async function loadRegion(reg){if(reg==REG)return;REG=reg;COURSES=ALL.filter(c=>
   try{const r=await fetch(`tee-times-${reg}.json`,{cache:"no-store"});if(!r.ok)throw 0;const j=await r.json();if(REG!=reg)return;TIMES=unpackFeed(j);KEPT={...(j.kept||{})};demo=false;
     const n=$("note"),at=new Date(j.generated_at),same=at.toDateString()==new Date().toDateString();n.hidden=false;
     n.textContent="Updated "+(same?"today at ":at.toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"})+", ")+at.toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"})+" · Confirm on the club’s page before you go";
-    n.classList.remove("warn");$("ncourses").textContent=new Set(TIMES.map(t=>t.course)).size}
+    n.classList.remove("warn");const nl=new Set(TIMES.map(t=>t.course)).size;$("ncl").innerHTML=nl?`Live times from <span id="ncourses">${nl}</span> ${nl==1?"course":"courses"}`:"Golf courses";$("lede2").textContent=nl?"Other courses open their own booking page, or say how to play there.":"We can’t show live times here right now, so each course opens its own booking page or says how to play there."}
   catch(e){if(REG!=reg)return;demo=true;TIMES=demoFeed();const n=$("note");n.hidden=false;n.classList.add("warn");n.innerHTML="<strong>Demo data.</strong> Live times are not connected yet, so these tee times are made up to show how the site works."}}
 // After the place changes: switch region if the nearest course is in another one, then redraw.
 async function moved(){const w=START||ME||HOME,reg=regionAt(w);$("city").textContent=cityAt(w,reg);
@@ -617,17 +623,26 @@ function render(){
   $("more").textContent="Show more courses";$("more").hidden=groups.length<=shown||view=="map";rows=r;
   const lab={online:"Book online",phone:"Call to book",walkup:"Walk-ins only, no bookings",enquiry:"Limited visitor access",contact:"Details still being confirmed",check:"Check it’s open",members:"Members and guests only",resort:"Resort guests only",private:"Members only, no public play"};
   const order=["online","phone","walkup","enquiry","contact","check","resort","members","private"];
+  const sites=COURSES.filter(c=>c.status==="online"&&c.enabled===false&&c.book_url&&!TIMES.some(t=>t.course===c.id)&&(!$("kind").checked||champ(c))).map(c=>({...c,d:km(w.lat??w.la,w.lo,c.lat,c.lon)})).filter(c=>c.d<=dm).sort((a,b)=>a.d-b.d);
   const q=$("dirq").value.trim().toLowerCase();
-  const list=COURSES.filter(c=>(c.status!=="online"||c.enabled===false&&!TIMES.some(t=>t.course===c.id))&&(!q||(c.name+" "+c.suburb).toLowerCase().includes(q))).map(c=>({...c,d:km(w.lat??w.la,w.lo,c.lat,c.lon)})).filter(c=>q||dm>=999||c.d<=dm).sort((a,b)=>a.d-b.d);
+  const list=COURSES.filter(c=>(q||!sites.some(x=>x.id===c.id))&&(c.status!=="online"||c.enabled===false&&!TIMES.some(t=>t.course===c.id))&&(!q||(c.name+" "+c.suburb).toLowerCase().includes(q))).map(c=>({...c,d:km(w.lat??w.la,w.lo,c.lat,c.lon)})).filter(c=>q||dm>=999||c.d<=dm).sort((a,b)=>a.d-b.d);
   const D=cur(),ymd=iso(D).replace(/-/g,""),gn=D.toLocaleDateString("en-US",{month:"short"})+"+"+String(D.getDate()).padStart(2,"0")+"+"+D.getFullYear();
   const WD=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
   const hrs=h=>`<table class="hrs"><thead><tr><th></th>${WD.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${Object.entries(h).map(([s,t])=>`<tr><th>${s}</th>${t.map(x=>`<td>${x}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
   const card=c=>`<div class="dc"><span class="course">${c.name}</span><div class="meta">${c.address||c.suburb} · ${Math.round(c.d)} km away${c.holes?" · "+c.holes+" holes":""}${c.par?" · Par "+c.par:""}</div>${c.note?`<p class="dn">${c.note}</p>`:""}${c.visitor_hours?`<div class="hw">${hrs(c.visitor_hours)}</div>`:""}<div class="acts">${c.book_url?`<a class="go" href="${c.book_url.replace("{date}",ymd).replace("{iso_date}",iso(D)).replace("{gn_date}",gn)}" target="_blank" rel="noopener">${c.cta||"Visit booking page"}</a>`:""}${c.phone?`<a class="lk" href="tel:${c.phone.replace(/[^\d+]/g,"")}">${c.phone}</a>`:""}${c.email?`<a class="lk" href="mailto:${c.email}">Email</a>`:""}${c.website?`<a class="lk" href="${c.website}" target="_blank" rel="noopener">Website</a>`:""}</div>${c.source==="directory"?`<p class="src">From directory listings, so confirm before you go.</p>`:""}</div>`;
+  {const el=$("sites"),N=sites.length,day=several||!dates.length?"":" for "+D.toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"});el.hidden=!N||view=="map";
+   const row=c=>`<li><div><div class="nm">${c.name}</div><div class="mt">${c.suburb} · ${c.d<10?c.d.toFixed(1):Math.round(c.d)} km${c.holes?" · "+c.holes+" holes":""}${c.par?" · Par "+c.par:""}</div>${c.note?`<div class="mt">${c.note}</div>`:""}</div><a class="go" href="${c.book_url.replace("{date}",ymd).replace("{iso_date}",iso(D)).replace("{gn_date}",gn)}" target="_blank" rel="noopener">Check times ↗</a></li>`;
+   el.innerHTML=`<h2>Check on the club’s site</h2><p class="sub">${N} ${N==1?"course":"courses"} within your distance ${N==1?"takes":"take"} bookings online, but we can’t show ${N==1?"its":"their"} times${day}. Only distance and the championship filter apply here.</p><ul>${sites.slice(0,allSites?N:6).map(row).join("")}</ul>${N>6&&!allSites?`<button class="more" id="moreSites">Show all ${N} courses</button>`:""}`;
+   if($("moreSites"))$("moreSites").onclick=()=>{allSites=true;render()};
+   if(N&&view!="map")$("count").innerHTML=(r.length?$("count").textContent+" ":"")+`<a class="tosites" href="#sites">${N} ${r.length?"more":N==1?"course":"courses"} to check on club sites ↓</a>`;
+   if(N&&!groups.length&&dates.length)$("list").innerHTML=`<div class="empty"><strong>${TIMES.length?"No live times match.":"No live times here right now."}</strong><br>${N} ${N==1?"course":"courses"} nearby ${N==1?"takes":"take"} bookings on ${N==1?"its":"their"} own site. See below.${dm<999&&TIMES.length?`<br><button class="more" id="widen">Search further away</button>`:""}</div>`;
+   if($("widen"))$("widen").onclick=()=>{$("dist").value=dm==10?"20":dm==20?"35":"999";shown=12;save();render()}}
   // Each group folds away, and the choice is remembered. Private clubs start folded. A name search opens every group.
   const shut=groupsShut();
   $("dirlist").innerHTML=order.map(k=>{const a=list.filter(c=>(lab[c.status]?c.status:"contact")===k);return a.length?`<details class="dg" data-k="${k}"${q||shut[k]===false?" open":""}><summary class="dh">${lab[k]} <span>${a.length}</span></summary>${a.map(card).join("")}</details>`:""}).join("")||`<div class="empty">${q?"No courses match that name.":`No other courses within ${dm} km. Try a larger distance, or search by name.`}</div>`;
   $("dirlist").querySelectorAll("details").forEach(d=>d.ontoggle=()=>{if($("dirq").value.trim())return;const s=groupsShut();s[d.dataset.k]=!d.open;try{localStorage.setItem(DIRK,JSON.stringify(s))}catch(e){}});
   drawMap(groups,chip,card,pf,w,dm)}
+let allSites=false;
 const DIRK="tee-dir-shut";
 function groupsShut(){try{const s=JSON.parse(localStorage.getItem(DIRK)||"null");if(s)return s}catch(e){}return{}}  // a group is folded unless it was opened
 // After "See all" on the map: back to the same spot, with that club's popup open.
