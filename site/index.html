@@ -211,6 +211,7 @@ a.picked{border-color:var(--accent)!important;box-shadow:0 0 0 1px var(--accent)
   </div>
   <p class="as" id="alertChan" hidden></p>
   <p class="as">You’ll get one message when new times appear that match these filters, never between 10pm and 6am. It stops by itself after this date, and every message has a Stop button.</p>
+  <p class="as" id="alertNo" hidden></p>
   <button type="button" class="go" id="alertOn">Turn on alert</button>
   <p class="am" id="alertMsg" role="status"></p>
   <div id="alertList"></div>
@@ -223,7 +224,7 @@ a.picked{border-color:var(--accent)!important;box-shadow:0 0 0 1px var(--accent)
   <p id="pkRate" hidden></p>
   <p id="pkNote" hidden></p>
   <a class="go" id="pkGo" target="_blank" rel="noopener"></a>
-  <p class="fine">Opens in a new tab. The club’s price is final.</p>
+  <p class="fine" id="pkFine">Opens in a new tab. The club’s price is final.</p>
 </div>
 <script>
 const EMBED_COURSES=[{"id": "moore-park", "name": "Moore Park Golf", "suburb": "Moore Park", "lat": -33.8955, "lon": 151.2245, "status": "online", "platform": "miclub", "host": "moorepark.miclub.com.au", "resource_id": 3050007, "enabled": true, "phone": "(02) 9663 1064", "note": "Course is being reduced to 12 holes."}, {"id": "cammeray", "name": "Cammeray Golf Club", "suburb": "Cammeray", "lat": -33.816, "lon": 151.216, "status": "online", "platform": "miclub", "host": "cammeray.miclub.com.au", "resource_id": 3000000, "enabled": true}, {"id": "northbridge", "name": "Northbridge Golf Club", "suburb": "Northbridge", "lat": -33.804, "lon": 151.223, "status": "online", "platform": "miclub", "host": "northbridge.miclub.com.au", "resource_id": 3000000, "enabled": true}, {"id": "eastlake", "name": "Eastlake Golf Club", "suburb": "Eastlakes", "lat": -33.925, "lon": 151.219, "status": "online", "platform": "miclub", "host": "www.eastlakegolfclub.com.au", "resource_id": 3000000, "enabled": true}, {"id": "chatswood", "name": "Newgreens Chatswood Golf Club", "suburb": "Chatswood", "lat": -33.799, "lon": 151.15, "status": "online", "platform": "miclub", "host": "chatswood.miclub.com.au", "resource_id": 3000000, "enabled": true}, {"id": "massey-park", "name": "Massey Park Golf Club", "suburb": "Concord", "lat": -33.8545, "lon": 151.098, "status": "online", "platform": "miclub", "host": "masseypark.miclub.com.au", "resource_id": 3000000, "enabled": true}, {"id": "balgowlah", "name": "Balgowlah Golf Club", "suburb": "Balgowlah", "lat": -33.799, "lon": 151.264, "status": "online", "platform": "miclub", "host": "www.balgowlahgolfclub.com.au", "resource_id": 3000000, "enabled": true}, {"id": "wakehurst", "name": "Wakehurst Golf Club", "suburb": "Seaforth", "lat": -33.77, "lon": 151.25, "status": "online", "platform": "miclub", "host": "www.wakehurstgolf.com.au", "resource_id": 3000000, "enabled": true}, {"id": "north-ryde", "name": "North Ryde Golf Club", "suburb": "North Ryde", "lat": -33.801, "lon": 151.125, "status": "online", "platform": "miclub", "host": "northryde.miclub.com.au", "resource_id": 3000000, "enabled": true}, {"id": "warringah", "name": "Warringah Golf Club", "suburb": "Allambie Heights", "lat": -33.765, "lon": 151.24, "status": "online", "platform": "miclub", "host": "warringah.miclub.com.au", "resource_id": 3000000, "enabled": true}, {"id": "gordon", "name": "Gordon Golf Club", "suburb": "Gordon", "lat": -33.755, "lon": 151.152, "status": "online", "platform": "miclub", "host": "www.gordongolfcourse.com.au", "resource_id": 187, "enabled": true}, {"id": "bexley", "name": "Bexley Golf Club", "suburb": "Bexley", "lat": -33.94, "lon": 151.122, "status": "online", "platform": "miclub", "host": "www.bexleygolf.com.au", "resource_id": 3000000, "enabled": true}, {"id": "the-coast", "name": "The Coast Golf Club", "suburb": "Little Bay", "lat": -33.975, "lon": 151.245, "status": "online", "platform": "miclub", "host": "www.coastgolf.com.au", "resource_id": 3000000, "enabled": true}, {"id": "carnarvon", "name": "Carnarvon Golf Club", "suburb": "Auburn", "lat": -33.853, "lon": 151.036, "status": "online", "platform": "miclub", "host": "carnarvon.miclub.com.au", "resource_id": 3000000, "enabled": true}, {"id": "long-reef", "name": "Long Reef Golf Club", "suburb": "Collaroy", "lat": -33.735, "lon": 151.301, "status": "online", "platform": "miclub", "host": "longreef.miclub.com.au", "resource_id": 3000000, "enabled": true}, {"id": "sefton", "name": "Sefton Golf Club", "suburb": "Sefton", "lat": -33.892, "lon": 151.017, "status": "online", "platform": "miclub", "host": "sefton.miclub.com.au", "resource_id": 3000000, "enabled": true}, {"id": "north-turramurra", "name": "North Turramurra Public Golf Club", "suburb": "North Turramurra", "lat": -33.724, "lon": 151.163, "status": "online", "platform": "miclub", "host": "northturramurra.miclub.com.au", "resource_id": 3000000, "enabled": true}, {"id": "kareela", "name": "Kareela Golf Club", "suburb": "Kareela", "lat": -34.015, "lon": 151.085, "status": "online", "platform": "miclub", "host": "kareela.miclub.com.au", "resource_id": 3000000, "enabled": true}, {"id": "lane-cove", "name": "Lane Cove Golf", "suburb": "Lane Cove", "lat": -33.812, "lon": 151.14, "status": "online", "platform": "quick18", "host": "lanecove.quick18.com", "enabled": false, "note": "Books online through Quick18. Times aren't shown here yet, so this opens their tee sheet for the day you've selected.", "cta": "Book online at Lane Cove", "book_url": "https://lanecove.quick18.com/teetimes/searchmatrix?teedate={date}"}, {"id": "bonnie-doon", "name": "Bonnie Doon", "suburb": "Pagewood", "lat": -33.935, "lon": 151.225, "status": "private", "platform": "none", "enabled": false, "phone": "(02) 9349 2101", "note": "Completely private. Members and their guests only."}, {"id": "the-lakes", "name": "The Lakes", "suburb": "Eastlakes", "lat": -33.9235, "lon": 151.213, "status": "enquiry", "platform": "none", "enabled": false, "phone": "(02) 9669 1311", "note": "Visitors by enquiry only (online form or phone). Visitor times: Mon from 9am, Tue from 12:30pm, Thu, Fri from 1:30pm. Cart $70, clubs $75.", "cta": "Request a tee time", "book_url": "https://thelakesgolfclub.com.au/cms/golf-booking-enquiry/"}];
@@ -264,6 +265,21 @@ const remember=p=>{try{localStorage.setItem(RECENTK,JSON.stringify([p,...recent(
 const forget=n=>{try{localStorage.setItem(RECENTK,JSON.stringify(recent().filter(q=>q.n.toLowerCase()!=n.toLowerCase())))}catch(e){}};
 const regionOf=c=>c.region||"nsw";
 const $=id=>document.getElementById(id);
+// Easy Tee courses have "api" set. Their times come from our own server when someone looks, are kept only on this page,
+// and are dropped after 5 minutes or when a fresh check fails. ET holds each course and day: {at, st: "wait", "ok" or "no"}.
+const ET_API="https://tee-time-easytee.teetimefinder.workers.dev",ET_KEEP=3e5,ET=new Map();
+const etKey=(c,d)=>c.id+"|"+d,etOld=e=>!e||e.st!="wait"&&Date.now()-e.at>=(e.st=="ok"?ET_KEEP:6e4);
+const etDrop=(c,d)=>{TIMES=TIMES.filter(t=>!(t.et&&t.course==c.id&&t.date==d))};
+async function etGet(c,d,reg){const k=etKey(c,d),e={st:"wait",at:Date.now()};ET.set(k,e);let rows=null;
+  try{const r=await fetch(`${ET_API}/times?`+new URLSearchParams({course:c.id,date:d}),{cache:"no-store",signal:AbortSignal.timeout(15e3)});if(!r.ok)throw 0;const j=await r.json();e.at=Math.min(Date.now(),Date.parse(j.at)||0);
+    rows=j.times.map(t=>({course:c.id,date:d,time:t.time,holes:t.holes,price:t.price,spots:Math.max(...t.players),players:t.players,group:t.includes.length?"Includes "+t.includes.join(", "):"",only:"",tee:"",et:true,
+      url:`${ET_API}/go?`+new URLSearchParams({course:c.id,date:d,t:`${t.time}|${t.holes??""}|${t.price??""}|${t.includes.join(",")}`})}))}catch(x){rows=null;e.at=Date.now()}
+  if(REG!=reg||ET.get(k)!==e)return;
+  etDrop(c,d);e.st=rows?"ok":"no";if(rows)TIMES=TIMES.concat(rows)}
+// Loads whatever this search needs, two days at a time, then draws it once.
+let etBusy=false;
+async function etLoad(want){if(etBusy)return;etBusy=true;const reg=REG,q=[...want],run=async()=>{for(let x;x=q.shift();)if(REG==reg)await etGet(x[0],x[1],reg)};
+  try{await Promise.all([run(),run()])}finally{etBusy=false;render()}}
 let ALL=EMBED_COURSES,COURSES=ALL,REG=null,TIMES=[],demo=false,day=0,shown=12,rows=[],ME=null,START=null,view="list",M=null,LY=null,fitKey="";
 let picked=null,farAt=null,farState="none",KEPT={},multi=false,sel=new Set([0]),extra=new Set();
 // The dates being searched: a picked later date, or the chosen tiles plus any later dates added to a several-day search.
@@ -519,11 +535,11 @@ const regionAt=p=>{let b=null,bd=1e9;ALL.forEach(c=>{if(c.lat==null)return;const
 // Loads a region's times, unless they're already loaded. Later dates load again when they're asked for.
 async function loadRegion(reg){if(reg==REG)return;REG=reg;COURSES=ALL.filter(c=>regionOf(c)==reg);
   const R=REGIONS[reg]||REGIONS.nsw;$("city").textContent=R.city;$("span").textContent=R.span;
-  farState="none";farAt=null;KEPT={};
+  farState="none";farAt=null;KEPT={};ET.clear();
   try{const r=await fetch(`tee-times-${reg}.json`,{cache:"no-store"});if(!r.ok)throw 0;const j=await r.json();if(REG!=reg)return;TIMES=unpackFeed(j);KEPT={...(j.kept||{})};demo=false;
     const n=$("note"),at=new Date(j.generated_at),same=at.toDateString()==new Date().toDateString();n.hidden=false;
     n.textContent="Updated "+(same?"today at ":at.toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"})+", ")+at.toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"})+" · Confirm on the club’s page before you go";
-    n.classList.remove("warn");const nl=new Set(TIMES.map(t=>t.course)).size;$("ncl").innerHTML=nl?`Live times from <span id="ncourses">${nl}</span> ${nl==1?"course":"courses"}`:"Golf courses";$("lede2").textContent=nl?"Other courses open their own booking page, or say how to play there.":"We can’t show live times here right now, so each course opens its own booking page or says how to play there."}
+    n.classList.remove("warn");const nl=new Set([...TIMES.map(t=>t.course),...COURSES.filter(c=>c.api).map(c=>c.id)]).size;$("ncl").innerHTML=nl?`Live times from <span id="ncourses">${nl}</span> ${nl==1?"course":"courses"}`:"Golf courses";$("lede2").textContent=nl?"Other courses open their own booking page, or say how to play there.":"We can’t show live times here right now, so each course opens its own booking page or says how to play there."}
   catch(e){if(REG!=reg)return;demo=true;TIMES=demoFeed();const n=$("note");n.hidden=false;n.classList.add("warn");n.innerHTML="<strong>Demo data.</strong> Live times are not connected yet, so these tee times are made up to show how the site works."}}
 // After the place changes: switch region if the nearest course is in another one, then redraw.
 async function moved(){const w=START||ME||HOME,reg=regionAt(w);$("city").textContent=cityAt(w,reg);
@@ -585,8 +601,13 @@ function setup(){
 function render(){
   closePick();PICKS.length=0;
   const by=Object.fromEntries(COURSES.map(c=>[c.id,c])),w=START||ME||HOME,pl=+$("players").value,hf=$("holes").value,f=+$("from").value*60,to=+$("to").value*60,mx=+$("price").value,dm=+$("dist").value,dates=selDates(),dt=dates[0],late={},several=dates.length>1,RG=REGIONS[REG]||REGIONS.nsw;dates.forEach(d=>late[d]=sunset(d,w.lat??w.la,w.lo,RG.tz)-ROUND_MINS);
+  const apis=demo?[]:COURSES.filter(c=>c.api&&km(w.lat??w.la,w.lo,c.lat,c.lon)<=dm&&(!$("kind").checked||champ(c)));
+  const want=apis.flatMap(c=>dates.map(d=>[c,d])).filter(([c,d])=>{const e=ET.get(etKey(c,d));if(e&&e.st=="ok"&&etOld(e))etDrop(c,d);return etOld(e)});
+  if(want.length)etLoad(want);
+  const etSt=(c,d)=>(ET.get(etKey(c,d))||{st:"wait"}).st,etWait=apis.filter(c=>dates.some(d=>etSt(c,d)=="wait")||want.some(x=>x[0]===c)),etNo=c=>!apis.includes(c)||!etWait.includes(c)&&dates.some(d=>etSt(c,d)=="no");
+  $("alertNo").hidden=!apis.length;$("alertNo").textContent=apis.length?`Alerts don’t cover ${apis.map(c=>c.name).join(", ")} yet.`:"";
   let r=TIMES.filter(x=>late[x.date]!=null&&by[x.course]).map(x=>{const party=partyOf(x);const shown=x.price==null?null:x.price/party,m=mins(x.time);return{...x,c:by[x.course],m,t:dates.indexOf(x.date)*1440+m,party,shown,each:x.only?null:shown}}).map(x=>({...x,d:km(w.lat??w.la,w.lo,x.c.lat,x.c.lon)}))
-   .filter(x=>(x.party==1?x.spots>=pl:x.party==pl)&&x.m>=f&&x.m<to&&(mx>=200||x.each==null||x.each<=mx)&&x.d<=dm&&(!$("kind").checked||champ(x.c))&&(hf=="0"||(hf=="9"?holesOf(x)&&holesOf(x)<18:fullRound(x,late[x.date],18))));
+   .filter(x=>(x.players?x.players.includes(pl):x.party==1?x.spots>=pl:x.party==pl)&&x.m>=f&&x.m<to&&(mx>=200||x.each==null||x.each<=mx)&&x.d<=dm&&(!$("kind").checked||champ(x.c))&&(hf=="0"||(hf=="9"?holesOf(x)&&holesOf(x)<18:fullRound(x,late[x.date],18))));
   const s=$("sort").value;r.sort((a,b)=>s=="p"?(a.each??999)-(b.each??999)||a.t-b.t:s=="d"?a.d-b.d||a.t-b.t:a.t-b.t||a.d-b.d);
   const last={};TIMES.forEach(t=>{if(!last[t.course]||t.date>last[t.course])last[t.course]=t.date});
   // Clubs that match the filters but have no times for this date yet (price and time of day aren't known until they do)
@@ -602,6 +623,9 @@ function render(){
       <ul>${rows.map(x=>`<li><span class="nm">${x.n}<span class="km"> · ${x.d<10?x.d.toFixed(1):Math.round(x.d)} km</span></span><span class="wh ${x.w.k||""}">${x.w.t}${x.w.s?`<small>${x.w.s}</small>`:""}</span></li>`).join("")}</ul>
       <div class="foot"><span>Based on when each course has put up times${RLOG.since?" since "+new Date(RLOG.since).toLocaleDateString("en-AU",{day:"numeric",month:"short"}):""}. A guide, not a promise.</span>${ALERTS_API?`<button type="button" id="soonAlert">Get an alert when new times match your filters</button>`:""}</div>`}
   else if(notYet.length&&!(far&&farState=="failed"))msg.push(`${notYet.length} nearby ${notYet.length==1?"club doesn’t":"clubs don’t"} show times for ${several?"these dates":"this date"} yet: ${notYet.map(x=>x.n).join(", ")}.`);
+  etWait.forEach(c=>msg.push(`Checking times at ${c.name}…`));
+  {const ok=apis.flatMap(c=>dates.map(d=>ET.get(etKey(c,d)))).filter(e=>e&&e.st=="ok");
+   if(apis.length&&!TIMES.some(t=>!t.et))$("note").textContent=ok.length?"Checked at "+new Date(Math.min(...ok.map(e=>e.at))).toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"})+" · Availability and prices are confirmed on the booking page":etWait.length?"Checking times…":"Live times can’t be checked right now"}
   $("unrel").textContent=msg.join(" ");$("unrel").hidden=!msg.length;
   const nc=new Set(r.map(x=>x.course)).size;$("count").textContent=r.length?`${distinct(r)} tee times at ${nc} ${nc==1?"course":"courses"}`:"";
   const pf=p=>p==null?"":"$"+(Number.isInteger(p)?p:p.toFixed(2));
@@ -623,9 +647,9 @@ function render(){
   $("more").textContent="Show more courses";$("more").hidden=groups.length<=shown||view=="map";rows=r;
   const lab={online:"Book online",phone:"Call to book",walkup:"Walk-ins only, no bookings",enquiry:"Limited visitor access",contact:"Details still being confirmed",check:"Check it’s open",members:"Members and guests only",resort:"Resort guests only",private:"Members only, no public play"};
   const order=["online","phone","walkup","enquiry","contact","check","resort","members","private"];
-  const sites=COURSES.filter(c=>c.status==="online"&&c.enabled===false&&c.book_url&&!TIMES.some(t=>t.course===c.id)&&(!$("kind").checked||champ(c))).map(c=>({...c,d:km(w.lat??w.la,w.lo,c.lat,c.lon)})).filter(c=>c.d<=dm).sort((a,b)=>a.d-b.d);
+  const sites=COURSES.filter(c=>c.status==="online"&&c.enabled===false&&c.book_url&&(c.api?etNo(c):!TIMES.some(t=>t.course===c.id))&&(!$("kind").checked||champ(c))).map(c=>({...c,d:km(w.lat??w.la,w.lo,c.lat,c.lon)})).filter(c=>c.d<=dm).sort((a,b)=>a.d-b.d);
   const q=$("dirq").value.trim().toLowerCase();
-  const list=COURSES.filter(c=>(q||!sites.some(x=>x.id===c.id))&&(c.status!=="online"||c.enabled===false&&!TIMES.some(t=>t.course===c.id))&&(!q||(c.name+" "+c.suburb).toLowerCase().includes(q))).map(c=>({...c,d:km(w.lat??w.la,w.lo,c.lat,c.lon)})).filter(c=>q||dm>=999||c.d<=dm).sort((a,b)=>a.d-b.d);
+  const list=COURSES.filter(c=>(q||!sites.some(x=>x.id===c.id))&&(c.status!=="online"||c.enabled===false&&!r.some(t=>t.course===c.id)&&(c.api?!etWait.includes(c):!TIMES.some(t=>t.course===c.id)))&&(!q||(c.name+" "+c.suburb).toLowerCase().includes(q))).map(c=>({...c,d:km(w.lat??w.la,w.lo,c.lat,c.lon)})).filter(c=>q||dm>=999||c.d<=dm).sort((a,b)=>a.d-b.d);
   const D=cur(),ymd=iso(D).replace(/-/g,""),gn=D.toLocaleDateString("en-US",{month:"short"})+"+"+String(D.getDate()).padStart(2,"0")+"+"+D.getFullYear();
   const WD=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
   const hrs=h=>`<table class="hrs"><thead><tr><th></th>${WD.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${Object.entries(h).map(([s,t])=>`<tr><th>${s}</th>${t.map(x=>`<td>${x}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
@@ -635,13 +659,16 @@ function render(){
    el.innerHTML=`<h2>Check on the club’s site</h2><p class="sub">${N} ${N==1?"course":"courses"} within your distance ${N==1?"takes":"take"} bookings online, but we can’t show ${N==1?"its":"their"} times${day}. Only distance and the championship filter apply here.</p><ul>${sites.slice(0,allSites?N:6).map(row).join("")}</ul>${N>6&&!allSites?`<button class="more" id="moreSites">Show all ${N} courses</button>`:""}`;
    if($("moreSites"))$("moreSites").onclick=()=>{allSites=true;render()};
    if(N&&view!="map")$("count").innerHTML=(r.length?$("count").textContent+" ":"")+`<a class="tosites" href="#sites">${N} ${r.length?"more":N==1?"course":"courses"} to check on club sites ↓</a>`;
-   if(N&&!groups.length&&dates.length)$("list").innerHTML=`<div class="empty"><strong>${TIMES.length?"No live times match.":"No live times here right now."}</strong><br>${N} ${N==1?"course":"courses"} nearby ${N==1?"takes":"take"} bookings on ${N==1?"its":"their"} own site. See below.${dm<999&&TIMES.length?`<br><button class="more" id="widen">Search further away</button>`:""}</div>`;
+   if(etWait.length&&!groups.length)$("list").innerHTML=`<div class="empty"><strong>Checking times…</strong></div>`;
+   else if(N&&!groups.length&&dates.length)$("list").innerHTML=`<div class="empty"><strong>${TIMES.length||apis.some(c=>dates.some(d=>etSt(c,d)=="ok"))?"No live times match.":"No live times here right now."}</strong><br>${N} ${N==1?"course":"courses"} nearby ${N==1?"takes":"take"} bookings on ${N==1?"its":"their"} own site. See below.${dm<999&&(TIMES.length||apis.length)?`<br><button class="more" id="widen">Search further away</button>`:""}</div>`;
    if($("widen"))$("widen").onclick=()=>{$("dist").value=dm==10?"20":dm==20?"35":"999";shown=12;save();render()}}
   // Each group folds away, and the choice is remembered. Private clubs start folded. A name search opens every group.
   const shut=groupsShut();
   $("dirlist").innerHTML=order.map(k=>{const a=list.filter(c=>(lab[c.status]?c.status:"contact")===k);return a.length?`<details class="dg" data-k="${k}"${q||shut[k]===false?" open":""}><summary class="dh">${lab[k]} <span>${a.length}</span></summary>${a.map(card).join("")}</details>`:""}).join("")||`<div class="empty">${q?"No courses match that name.":`No other courses within ${dm} km. Try a larger distance, or search by name.`}</div>`;
   $("dirlist").querySelectorAll("details").forEach(d=>d.ontoggle=()=>{if($("dirq").value.trim())return;const s=groupsShut();s[d.dataset.k]=!d.open;try{localStorage.setItem(DIRK,JSON.stringify(s))}catch(e){}});
   drawMap(groups,chip,card,pf,w,dm)}
+// Coming back to the page checks again if the times are more than 5 minutes old.
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&REG&&!pickA&&[...ET.values()].some(etOld))render()});
 let allSites=false;
 const DIRK="tee-dir-shut";
 function groupsShut(){try{const s=JSON.parse(localStorage.getItem(DIRK)||"null");if(s)return s}catch(e){}return{}}  // a group is folded unless it was opened
@@ -667,11 +694,12 @@ function showPick(x,a,byKey){closePick();
   const price=x.shown==null?"":x.party>1?`${money(x.shown)} each (${money(x.price)} for ${x.party})`:money(x.shown)+" per player";
   const when=new Date(x.date+"T00:00:00").toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"});
   $("pkTime").innerHTML=fmt(x.m)+" · "+when;$("pkName").textContent=c.name;
-  $("pkFacts").textContent=[h?h+" holes":"",price,x.party>1?"":x.spots+(x.spots==1?" spot left":" spots left")].filter(Boolean).join(" · ");
+  $("pkFacts").textContent=[h?h+" holes":"",price,x.players&&x.players.length<x.spots?"for "+x.players.join(" or ")+" players":x.party>1?"":x.spots+(x.spots==1?" spot left":" spots left")].filter(Boolean).join(" · ");
   // Leave out a rate name that only repeats the holes.
   const rate=[x.tee?teeTag(x.tee):"",/^\d+\s*-?\s*holes?$/i.test(raw.trim())?"":raw].filter(Boolean).join(" · ");
   $("pkRate").textContent=rate;$("pkRate").hidden=!rate;
-  $("pkNote").textContent=c.note||"";$("pkNote").hidden=!c.note;
+  $("pkNote").textContent=c.note||"";$("pkNote").hidden=!c.note||!!x.et;
+  $("pkFine").textContent=x.et?"We’ll check it’s still available, then open Easy Tee’s booking page in a new tab. Final price is shown there.":"Opens in a new tab. The club’s price is final.";
   const go=$("pkGo");go.href=x.url;go.textContent=c.cta||"Book at the club";
   // It sits in the page, so it scrolls with the time it came from. Above the time when there's no room below.
   p.hidden=false;const r=a.getBoundingClientRect(),w=p.offsetWidth,ph=p.offsetHeight,dw=document.documentElement.clientWidth,mid=r.left+r.width/2,left=Math.max(8,Math.min(mid-w/2,dw-w-8)),up=r.bottom+10+ph>innerHeight-8&&r.top-10-ph>8;

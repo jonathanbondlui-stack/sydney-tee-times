@@ -2884,12 +2884,13 @@
   "status": "online",
   "platform": "easytee",
   "enabled": false,
-  "note": "Books online through EasyTee. Its times can't be shown here, so this opens its booking page.",
+  "note": "Books online through Easy Tee.",
   "cta": "Book online at Canberra Public",
   "book_url": "https://app.easyteegolf.com/course/canberra-public-golf-course/",
   "checked": "2026-11-08",
   "source": "club",
-  "region": "act"
+  "region": "act",
+  "api": true
  },
  {
   "id": "queanbeyan",
